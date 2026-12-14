@@ -24,13 +24,14 @@ scoreboard objectives add elmulti_p15 dummy {"text":"EXTRA LIFE","color":"yellow
 scoreboard objectives add elmulti_p16 dummy {"text":"EXTRA LIFE","color":"yellow","bold":true}
 
 # Constants
+scoreboard players set #10 elmulti_const 10
 scoreboard players set #100 elmulti_const 100
 
 # ------------ TRIGGERS ------------
-scoreboard objectives add elmulti trigger
-scoreboard objectives add donation trigger
-scoreboard objectives add dono_add trigger
-scoreboard objectives add dono_remove trigger
+scoreboard objectives add ExtraLifeMultiTracker trigger
+scoreboard objectives add elmulti_donation trigger
+scoreboard objectives add elmulti_dono_add trigger
+scoreboard objectives add elmulti_dono_remove trigger
 scoreboard objectives add milestones trigger
 scoreboard objectives add elmulti_admin trigger
 scoreboard objectives add elmulti_claim trigger
@@ -92,6 +93,7 @@ scoreboard objectives setdisplay sidebar.team.white elmulti_p13
 scoreboard objectives setdisplay sidebar.team.gray elmulti_p14
 scoreboard objectives setdisplay sidebar.team.dark_gray elmulti_p15
 scoreboard objectives setdisplay sidebar.team.black elmulti_p16
+scoreboard objectives add elmulti_blank dummy
 
 # Storage Registry for Looping All 16 Boards
 data modify storage elmulti:boards all set value [ \
@@ -112,7 +114,6 @@ data modify storage elmulti:boards all set value [ \
   {id: 15, obj: "elmulti_p15", team: "elmulti_p15", color: "dark_gray", label: "Dark Gray"}, \
   {id: 16, obj: "elmulti_p16", team: "elmulti_p16", color: "black", label: "Black"} \
 ]
-
-execute unless score #initialized elmulti_const matches 1 run tellraw @a[scores={}] [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"Welcome to the Extra Life Tracker! An admin must run ","color":"white"},{"text":"[Initialize]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/function elmulti:init"}},{"text":" before anything other than that yellow text on the right works!","color":"white"}]
-
-tellraw @a [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"Loaded!","color":"green"}]
+tellraw @a [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"Extra Life SMP Tracker Loaded!","color":"green"}]
+tellraw @a {"text":"-----------------------------------","color":"gray"}
+execute unless score #initialized elmulti_const matches 1 run tellraw @a[scores={}] [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"Hello, I'm the Extra Life Tracker. Right now I don't do much except put that yellow \"Extra Life\" text on the blank Didsplay on the side of your screen. If you're an admin, please click: ","color":"white"},{"text":"[Initialize]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/function elmulti:init"}}]

@@ -10,6 +10,7 @@ tag @s remove elmulti_global_view
 
 # Join team and initialize personal storage entry
 $team join elmulti_p$(id) @s
+$scoreboard objectives setdisplay sidebar.team.$(color) elmulti_p$(id)
 $data modify storage elmulti:players p$(id) set value {cents: 0, goal_mode: "campaign", campaign_goal: "Not Set", stretch_goal: "Not Set", milestones: []}
 
 # Check for Solo Player before display update

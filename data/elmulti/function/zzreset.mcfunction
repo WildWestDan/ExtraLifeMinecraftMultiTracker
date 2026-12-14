@@ -21,7 +21,6 @@ scoreboard objectives remove elmulti_global
 scoreboard objectives remove elmulti_const
 scoreboard objectives remove elmulti_slots
 scoreboard objectives remove elmulti_player
-scoreboard objectives remove elmulti_leave_game
 scoreboard objectives remove elmulti_p1
 scoreboard objectives remove elmulti_p2
 scoreboard objectives remove elmulti_p3
@@ -38,12 +37,13 @@ scoreboard objectives remove elmulti_p13
 scoreboard objectives remove elmulti_p14
 scoreboard objectives remove elmulti_p15
 scoreboard objectives remove elmulti_p16
+scoreboard objectives remove elmulti_blank
 
 # Remove all triggers
-scoreboard objectives remove elmulti
-scoreboard objectives remove donation
-scoreboard objectives remove dono_add
-scoreboard objectives remove dono_remove
+scoreboard objectives remove ExtraLifeMultiTracker
+scoreboard objectives remove elmulti_donation
+scoreboard objectives remove elmulti_dono_add
+scoreboard objectives remove elmulti_dono_remove
 scoreboard objectives remove milestones
 scoreboard objectives remove elmulti_admin
 scoreboard objectives remove elmulti_claim

@@ -18,6 +18,6 @@
   },
   "no": {
     "label": { "text": "Cancel", "color": "gray" },
-    "action": { "type": "show_dialog", "dialog": "elmulti:admin_menu" }
+    "action": { "type": "show_dialog", "dialog": "elmulti:group_menu" }
   }
 }

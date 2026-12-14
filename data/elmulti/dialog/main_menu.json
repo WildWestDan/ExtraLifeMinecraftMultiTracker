@@ -1,6 +1,6 @@
 {
   "type": "minecraft:multi_action",
-  "title": { "text": "Extra Life Multi-Tracker", "color": "aqua" },
+  "title": { "text": "Extra Life SMP Tracker", "color": "aqua" },
   "columns": 2,
   "actions": [
     {
@@ -9,58 +9,56 @@
       "action": { "type": "show_dialog", "dialog": "elmulti:donation" }
     },
     {
-      "label": { "text": "Select Active Milestone", "color": "gold", "bold": true },
+      "label": { "text": "Select Visible Milestones", "color": "gold", "bold": true },
+      "tooltip": [
+        { "text": "Choose which milestone appears at the top of your sidebar.", "color": "white" }
+      ],
       "width": 180,
       "action": { "type": "run_command", "command": "trigger milestones set 1" }
     },
     {
-      "label": { "text": "Swap Personal / Global Display", "color": "yellow" },
-      "width": 180,
+      "label": { "text": "Personal Display", "color": "yellow" },
+      "tooltip": [
+        { "text": "Shows your personal fundraiser sidebar.", "color": "white" }
+      ],
       "action": { "type": "run_command", "command": "trigger elmulti_view set 1" }
-    },    
+    },
     {
-      "label": { "text": "Swap Goal / Stretch Text", "color": "yellow" },
-      "width": 180,
+      "label": { "text": "Global Display", "color": "yellow" },
+      "tooltip": [
+        { "text": "Switches your sidebar to view the server-wide Group Tracker.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_view set 2" }
+    },
+    {
+      "label": { "text": "Hide Your Display", "color": "yellow" },
+      "tooltip": [
+        { "text": "Hides the fundraiser sidebar from your own screen.", "color": "white" },
+        { "text": "\nClick Personal or Global Display to bring it back.", "color": "gray" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_view set 3" }
+    },
+    {
+      "label": { "text": "Swap Goal / Stretch", "color": "yellow" },
+      "tooltip": [
+        { "text": "Manually switches the bottom line between your Campaign Goal and Stretch Goal.", "color": "white" }
+      ],
       "action": { "type": "run_command", "command": "trigger elmulti_goal_mode set 1" }
     },
     {
-      "label": { "text": "Get Milestone Book", "color": "#B59CFF" },
-      "width": 180,
-      "action": { "type": "run_command", "command": "trigger elmulti_book set 1" }
-    },
-    {
-      "label": { "text": "Save / Update Book", "color": "#a084f3" },
-      "width": 180,
-      "action": { "type": "run_command", "command": "trigger elmulti_book set 2" }
-    },
-    {
-      "label": { "text": "Choose Fundraiser Color", "color": "aqua" },
-      "width": 180,
-      "tooltip": { "text": "Each Player has to be on their own color (Minecraft team, technically)\n in order to have a personal total on screen.", "color": "yellow" },
-      "action": { "type": "show_dialog", "dialog": "elmulti:onboarding" }
-    },
-    {
-      "label": { "text": "Leave Fundraiser Color", "color": "white" },
-      "width": 180,
-      "action": { "type": "show_dialog", "dialog": "elmulti:leave_confirm" }
-    },
-    {
-      "label": { "text": "Solo Fundraiser Settings", "color": "light_purple" },
-      "width": 180,
+      "label": { "text": "Personal Config", "color": "gray" },
       "tooltip": [
-        { "text": "Options for when you're the only fundraiser on a server.", "color": "white" },
-        { "text": "\nLets you hide the sidebar from non-fundraisers.", "color": "gray" }
+        { "text": "Set up your fundraiser color, edit your Milestones, or adjust group settings.", "color": "white" }
       ],
-      "action": { "type": "show_dialog", "dialog": "elmulti:solo_settings" }
+      "action": { "type": "show_dialog", "dialog": "elmulti:config_menu" }
     },
     {
-      "label": { "text": "Admin / Group Settings (OP)", "color": "gray" },
-      "width": 180,
+      "label": { "text": "Group Config (OP)", "color": "gray" },
       "tooltip": [
         { "text": "Requires Admin Tag", "color": "red" },
         { "text": "\nOPs can get access to this by running:\n", "color": "white" },
         { "text": "/function elmulti:admin/grant_admin", "color": "gold" }
-      ],      
+      ],
       "action": { "type": "run_command", "command": "trigger elmulti_admin set 1" }
     }
   ]

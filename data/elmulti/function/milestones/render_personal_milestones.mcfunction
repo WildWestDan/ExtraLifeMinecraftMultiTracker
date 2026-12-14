@@ -16,6 +16,10 @@ execute if score #sel_idx elmulti_const < #ms_len elmulti_const store result sto
 execute if score #sel_idx elmulti_const < #ms_len elmulti_const run data modify storage elmulti:temp sel.slot set value ".Line1"
 execute if score #sel_idx elmulti_const < #ms_len elmulti_const run data modify storage elmulti:temp sel.score set value 70
 execute if score #sel_idx elmulti_const < #ms_len elmulti_const run function elmulti:milestones/apply_personal_slot with storage elmulti:temp sel
+execute if score #sel_idx elmulti_const < #ms_len elmulti_const run function elmulti:milestones/auto_check_goal with storage elmulti:temp sel
+
+# Refresh Goal/Stretch Line
+function elmulti:boards/update_personal_goal with storage elmulti:temp sel
 
 # Slot 2
 scoreboard players add #sel_idx elmulti_const 1

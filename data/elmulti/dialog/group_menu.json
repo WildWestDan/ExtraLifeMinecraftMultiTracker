@@ -1,0 +1,68 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Group Settings", "color": "aqua" },
+  "columns": 2,
+  "actions": [
+    {
+      "label": { "text": "Select Visible Milestone", "color": "gold", "bold": true },
+      "width": 175,
+      "tooltip": [
+        { "text": "Choose which milestone appears at the top of the Group Sidebar.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_admin set 3" }
+    },
+    {
+      "label": { "text": "Swap Goal / Stretch", "color": "yellow" },
+      "width": 175,
+      "tooltip": [
+        { "text": "Manually switches the bottom line between Group Goal and Group Stretch.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_admin set 4" }
+    },
+    {
+      "label": { "text": "Create / Edit Group Milestones", "color": "#B59CFF" },
+      "width": 175,
+      "tooltip": [
+        { "text": "Gives you the Group Milestone Book & Quill to write or edit server-wide goals.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_admin set 6" }
+    },
+    {
+      "label": { "text": "Save / Update Group Book", "color": "#B59CFF" },
+      "width": 175,
+      "tooltip": [
+        { "text": "Hold your edited Group Milestone Book in your main hand to save it.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_admin set 2" }
+    },
+    {
+      "label": { "text": "Randomize Colors", "color": "aqua" },
+      "width": 175,
+      "tooltip": [
+        { "text": "Assigns a random open color to every ONLINE player who hasn't claimed one.\nYou read that ONLINE part, right?", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_admin set 8" }
+    },
+    {
+      "label": { "text": "Clear Player Colors", "color": "white" },
+      "width": 175,
+      "tooltip": [
+        { "text": "Clear a single player's color or wipe all 16 colors at once.", "color": "white" }
+      ],
+      "action": { "type": "show_dialog", "dialog": "elmulti:admin_free_slot" }
+    },
+    {
+      "label": { "text": "Remove Datapack Data", "color": "red" },
+      "width": 175,
+      "tooltip": [
+        { "text": "Wipes all scoreboards, teams, and saved data cleanly.", "color": "white" }
+      ],
+      "action": { "type": "show_dialog", "dialog": "elmulti:admin_confirm_reset" }
+    }
+  ],
+  "exit_action": {
+    "label": { "text": "← Config Menu", "color": "light_purple" },
+    "width": 175,
+    "action": { "type": "show_dialog", "dialog": "elmulti:config_menu" }
+  }
+}

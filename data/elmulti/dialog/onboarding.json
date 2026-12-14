@@ -3,6 +3,9 @@
   "title": { "text": "Choose Your Team Color", "color": "aqua" },
   "columns": 2,
   "actions": [
+    { "label": { "text": "White", "color": "white" }, 
+      "tooltip": { "text": "This is the best option for a Solo Fundraiser on a multiplayer server.", "color": "yellow" },
+    "action": { "type": "run_command", "command": "trigger elmulti_claim set 13" } },
     { "label": { "text": "Aqua", "color": "aqua" }, "action": { "type": "run_command", "command": "trigger elmulti_claim set 1" } },
     { "label": { "text": "Gold", "color": "gold" }, "action": { "type": "run_command", "command": "trigger elmulti_claim set 2" } },
     { "label": { "text": "Green", "color": "green" }, "action": { "type": "run_command", "command": "trigger elmulti_claim set 3" } },
@@ -15,7 +18,6 @@
     { "label": { "text": "Dark Purple", "color": "dark_purple" }, "action": { "type": "run_command", "command": "trigger elmulti_claim set 10" } },
     { "label": { "text": "Dark Red", "color": "dark_red" }, "action": { "type": "run_command", "command": "trigger elmulti_claim set 11" } },
     { "label": { "text": "Dark Blue", "color": "dark_blue" }, "action": { "type": "run_command", "command": "trigger elmulti_claim set 12" } },
-    { "label": { "text": "White", "color": "white" }, "action": { "type": "run_command", "command": "trigger elmulti_claim set 13" } },
     { "label": { "text": "Gray", "color": "gray" }, "action": { "type": "run_command", "command": "trigger elmulti_claim set 14" } },
     { "label": { "text": "Dark Gray", "color": "dark_gray" }, "action": { "type": "run_command", "command": "trigger elmulti_claim set 15" } },
     { "label": { "text": "Black", "color": "black" }, "action": { "type": "run_command", "command": "trigger elmulti_claim set 16" } }

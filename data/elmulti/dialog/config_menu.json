@@ -1,0 +1,62 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Personal Config Menu", "color": "aqua" },
+  "columns": 2,
+  "actions": [
+    {
+      "label": { "text": "Create / Edit Milestones", "color": "#B59CFF" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Gives you a Milestone Book & Quill to write or edit your goals and milestones.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_book set 1" }
+    },
+    {
+      "label": { "text": "Save / Update Personal Book", "color": "#B59CFF" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Hold your edited Milestone Book in your main hand and click to save it to your sidebar.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_book set 2" }
+    },
+    {
+      "label": { "text": "Choose Fundraiser Color", "color": "aqua" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Claim one of the 16 fundraiser colors to start tracking your personal totals.", "color": "white" }
+      ],
+      "action": { "type": "show_dialog", "dialog": "elmulti:onboarding" }
+    },
+    {
+      "label": { "text": "Remove Fundraiser Color", "color": "white" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Leaves your current fundraiser color and clears your saved personal goals/milestones.", "color": "white" }
+      ],
+      "action": { "type": "show_dialog", "dialog": "elmulti:leave_confirm" }
+    },
+    {
+      "label": { "text": "Show Global Sidebar (Solo)", "color": "light_purple" },
+      "width": 165,
+      "tooltip": [
+        { "text": "For solo fundraisers on a multiplayer server:", "color": "yellow" },
+        { "text": "\nShows the tracker sidebar to everyone else on the server who hasn't claimed a color. (Default)", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_solo set 1" }
+    },
+    {
+      "label": { "text": "Hide Global Sidebar (Solo)", "color": "light_purple" },
+      "width": 165,
+      "tooltip": [
+        { "text": "For solo fundraisers on a multiplayer server:", "color": "yellow" },
+        { "text": "\nHides the sidebar from everyone else on the server while keeping yours visible.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_solo set 2" }
+    }
+  ],
+  "exit_action": {
+    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "width": 165,
+    "action": { "type": "show_dialog", "dialog": "elmulti:main_menu" }
+  }
+}

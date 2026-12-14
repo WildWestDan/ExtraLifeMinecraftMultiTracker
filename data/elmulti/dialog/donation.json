@@ -23,14 +23,14 @@
       "label": { "text": "Add Amount", "color": "dark_green" },
       "action": {
         "type": "dynamic/run_command",
-        "template": "trigger dono_add set $(dollars)$(cents)"
+        "template": "trigger elmulti_dono_add set $(dollars)$(cents)"
       }
     },
     {
       "label": { "text": "Subtract Amount", "color": "red" },
       "action": {
         "type": "dynamic/run_command",
-        "template": "trigger dono_remove set $(dollars)$(cents)"
+        "template": "trigger elmulti_dono_remove set $(dollars)$(cents)"
       }
     }
   ],

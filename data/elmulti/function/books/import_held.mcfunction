@@ -1,4 +1,4 @@
-execute unless entity @s[tag=elmulti_active] run tellraw @s [{"text":"<Extra Life Tracker> ","color":"red"},{"text":"Claim a fundraising color first using ","color":"white"},{"text":"[/trigger elmulti]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti"}},{"text":".","color":"white"}]
+execute unless entity @s[tag=elmulti_active] run tellraw @s [{"text":"<Extra Life Tracker> ","color":"red"},{"text":"Claim a fundraising color first using ","color":"white"},{"text":"[/trigger ExtraLifeMultiTracker]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger ExtraLifeMultiTracker"}},{"text":".","color":"white"}]
 execute unless entity @s[tag=elmulti_active] run return 0
 
 # Verify player is holding a Book & Quill in mainhand
@@ -36,4 +36,6 @@ scoreboard players set @s milestones 2
 function elmulti:milestones/select_milestone
 scoreboard players reset @s milestones
 
-tellraw @s [{"text":"<Extra Life Tracker> ","color":"dark_green"},{"text":"Nice work! Your Milestones & goals magically went from your book to the scoreboard on your right! If you want to select a different lilestone as the top one in that list, click here: ","color":"white"},{"text":"[Pick Active Milestone]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger milestones set 1"}}]
+tellraw @s [{"text":"<Extra Life Tracker> ","color":"dark_green"},{"text":"Nice work! Your Milestones & goals magically went from your book to the scoreboard on your right! If you want to select a different milestone as the top one in that list, click here:\n","color":"white"},{"text":"[Change Top Milestone Here]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger milestones set 1"}}]
+execute if score #is_group_mode elmulti_const matches 0 if entity @s[tag=elmulti_active] run tellraw @s [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"You can turn the scoreboard off for everyone else on the server from the Main Menu.","color":"white"}]
+execute if score #is_group_mode elmulti_const matches 1 if entity @s[tag=elmulti_active] run tellraw @s [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"Remember, if you're fundraising with other people on a server, each of you can swap your Display between your own Total & Milestones and the Group Total & Milestones from the main menu!","color":"white"}]

@@ -29,6 +29,6 @@
   ],
   "exit_action": {
     "label": { "text": "← Admin Menu", "color": "light_purple" },
-    "action": { "type": "show_dialog", "dialog": "elmulti:admin_menu" }
+    "action": { "type": "show_dialog", "dialog": "elmulti:group_menu" }
   }
 }

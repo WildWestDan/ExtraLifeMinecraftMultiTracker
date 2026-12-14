@@ -1,0 +1,1 @@
+$data modify storage elmulti:temp num.ch set string storage elmulti:temp num.raw $(start) $(end)

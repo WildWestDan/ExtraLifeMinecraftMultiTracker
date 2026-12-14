@@ -18,6 +18,10 @@ execute if score #sel_idx elmulti_const < #ms_len elmulti_const run data modify 
 execute if score #sel_idx elmulti_const < #ms_len elmulti_const run data modify storage elmulti:temp gsel.score set value 70
 execute if score #sel_idx elmulti_const < #ms_len elmulti_const run function elmulti:admin/apply_group_slot with storage elmulti:temp gsel
 
+# Refresh Goal/Stretch Line
+function elmulti:admin/auto_check_group_goal with storage elmulti:temp gsel
+function elmulti:admin/update_group_goal
+
 # Slot 2
 scoreboard players add #sel_idx elmulti_const 1
 execute if score #sel_idx elmulti_const < #ms_len elmulti_const store result storage elmulti:temp gsel.idx int 1 run scoreboard players get #sel_idx elmulti_const
