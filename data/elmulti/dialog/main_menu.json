@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Extra Life Multi-Tracker", "color": "aqua" },
+  "columns": 2,
+  "actions": [
+    {
+      "label": { "text": "Add / Remove Donation", "color": "dark_green", "bold": true },
+      "action": { "type": "show_dialog", "dialog": "elmulti:donation" }
+    },
+    {
+      "label": { "text": "Select Active Milestone", "color": "gold", "bold": true },
+      "action": { "type": "run_command", "command": "trigger milestones set 1" }
+    },
+    {
+      "label": { "text": "Get Milestone Book", "color": "yellow" },
+      "action": { "type": "run_command", "command": "trigger elmulti_book set 1" }
+    },
+    {
+      "label": { "text": "Save / Update Book", "color": "aqua" },
+      "action": { "type": "run_command", "command": "trigger elmulti_book set 2" }
+    },
+    {
+      "label": { "text": "Toggle Personal / Global", "color": "white" },
+      "action": { "type": "run_command", "command": "trigger elmulti_view set 1" }
+    },    
+    {
+      "label": { "text": "Switch Goal / Stretch", "color": "light_purple" },
+      "action": { "type": "run_command", "command": "trigger elmulti_goal_mode set 1" }
+    },
+    {
+      "label": { "text": "Choose Fundraiser Color", "color": "aqua" },
+      "tooltip": { "text": "Each Player has to be on their own color (Minecraft team, technically)\n in order to have a personal total on screen.", "color": "yellow" },
+      "action": { "type": "show_dialog", "dialog": "elmulti:onboarding" }
+    },
+    {
+      "label": { "text": "Leave Fundraiser Color", "color": "red" },
+      "tooltip": { "text": "Leaving the color will remove all your milestones and totals permanently!.", "color": "red" },
+      "action": { "type": "run_command", "command": "trigger elmulti_leave set 1" }
+    },
+    {
+      "label": { "text": "Admin Settings (OP)", "color": "gray" },
+      "tooltip": [
+        { "text": "Requires Admin Tag", "color": "red" },
+        { "text": "\nOPs can get this tag by running:\n", "color": "white" },
+        { "text": "/function elmulti:admin/grant_admin", "color": "gold" }
+      ],      
+      "action": { "type": "run_command", "command": "trigger elmulti_admin set 1" }
+    }
+  ]
+}

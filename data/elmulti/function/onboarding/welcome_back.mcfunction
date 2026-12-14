@@ -1,0 +1,1 @@
+tellraw @s [{"text":"[EL Multi-Tracker] ","color":"aqua"},{"text":"Welcome back! Click ","color":"white"},{"text":"[Open Menu]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti"}},{"text":" anytime to manage donations or milestones.","color":"white"}]

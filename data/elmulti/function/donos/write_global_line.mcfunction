@@ -1,0 +1,1 @@
+$scoreboard players display name .GroupTotal elmulti_global [{"text":"Group Total: ","color":"aqua"},{"text":"$$(dol).$(pad)$(cnt)","color":"dark_green"}]

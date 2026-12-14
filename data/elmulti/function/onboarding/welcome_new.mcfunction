@@ -1,0 +1,2 @@
+tag @s add elmulti_joined
+tellraw @s [{"text":"[EL Multi-Tracker] ","color":"aqua"},{"text":"Welcome! If you're fundraising, click ","color":"white"},{"text":"[Join Tracker]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti"}},{"text":" to pick a team color and set up your goals.","color":"white"}]

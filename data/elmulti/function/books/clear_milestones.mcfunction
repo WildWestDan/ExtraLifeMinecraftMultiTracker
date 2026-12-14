@@ -1,0 +1,1 @@
+$data modify storage elmulti:players p$(id).milestones set value []

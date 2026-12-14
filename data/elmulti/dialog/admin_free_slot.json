@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Free Team Color Slot", "color": "yellow" },
+  "columns": 2,
+  "actions": [
+    { "label": { "text": "Free Aqua (1)", "color": "aqua" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 101" } },
+    { "label": { "text": "Free Gold (2)", "color": "gold" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 102" } },
+    { "label": { "text": "Free Green (3)", "color": "green" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 103" } },
+    { "label": { "text": "Free Light Purple (4)", "color": "light_purple" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 104" } },
+    { "label": { "text": "Free Red (5)", "color": "red" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 105" } },
+    { "label": { "text": "Free Yellow (6)", "color": "yellow" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 106" } },
+    { "label": { "text": "Free Blue (7)", "color": "blue" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 107" } },
+    { "label": { "text": "Free Dark Aqua (8)", "color": "dark_aqua" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 108" } },
+    { "label": { "text": "Free Dark Green (9)", "color": "dark_green" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 109" } },
+    { "label": { "text": "Free Dark Purple (10)", "color": "dark_purple" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 110" } },
+    { "label": { "text": "Free Dark Red (11)", "color": "dark_red" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 111" } },
+    { "label": { "text": "Free Dark Blue (12)", "color": "dark_blue" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 112" } },
+    { "label": { "text": "Free White (13)", "color": "white" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 113" } },
+    { "label": { "text": "Free Gray (14)", "color": "gray" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 114" } },
+    { "label": { "text": "Free Dark Gray (15)", "color": "dark_gray" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 115" } },
+    { "label": { "text": "Free Black (16)", "color": "black" }, "action": { "type": "run_command", "command": "trigger elmulti_admin set 116" } }
+  ],
+  "exit_action": {
+    "label": { "text": "← Admin Menu", "color": "light_purple" },
+    "action": { "type": "show_dialog", "dialog": "elmulti:admin_menu" }
+  }
+}

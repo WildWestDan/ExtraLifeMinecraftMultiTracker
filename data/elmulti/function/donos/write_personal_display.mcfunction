@@ -1,0 +1,1 @@
+$scoreboard players display name .PersonalTotal elmulti_p$(id) [{"text":"Personal: ","color":"aqua"},{"text":"$$(dol).$(pad)$(cnt)","color":"dark_green"}]

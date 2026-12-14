@@ -1,0 +1,1 @@
+$scoreboard players display name .GroupTotal $(obj) [{"text":"Group: ","color":"aqua"},{"text":"$$(dol).$(pad)$(cnt)","color":"dark_green"}]
