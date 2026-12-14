@@ -1,10 +1,11 @@
+$scoreboard players reset .Line1 $(obj)
+$scoreboard players reset .Line2 $(obj)
+$scoreboard players reset .Line3 $(obj)
+
 $scoreboard players display numberformat .GroupTotal $(obj) blank
 $scoreboard players display numberformat .PersonalTotal $(obj) blank
 $scoreboard players display numberformat .Spacer1 $(obj) blank
 $scoreboard players display numberformat .Header $(obj) blank
-$scoreboard players display numberformat .Line1 $(obj) blank
-$scoreboard players display numberformat .Line2 $(obj) blank
-$scoreboard players display numberformat .Line3 $(obj) blank
 $scoreboard players display numberformat .Spacer2 $(obj) blank
 $scoreboard players display numberformat .Goal $(obj) blank
 

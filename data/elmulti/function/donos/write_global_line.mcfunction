@@ -1,1 +1,2 @@
-$scoreboard players display name .GroupTotal elmulti_global [{"text":"Group Total: ","color":"aqua"},{"text":"$$(dol).$(pad)$(cnt)","color":"dark_green"}]
+$execute if score #is_group_mode elmulti_const matches 0 run scoreboard players display name .GroupTotal elmulti_global [{"text":"Current Total: ","color":"aqua"},{"text":"$$(dol).$(pad)$(cnt)","color":"dark_green"}]
+$execute if score #is_group_mode elmulti_const matches 1 run scoreboard players display name .GroupTotal elmulti_global [{"text":"Group Total: ","color":"aqua"},{"text":"$$(dol).$(pad)$(cnt)","color":"dark_green"}]

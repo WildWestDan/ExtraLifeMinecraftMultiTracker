@@ -4,44 +4,61 @@
   "columns": 2,
   "actions": [
     {
-      "label": { "text": "Add / Remove Donation", "color": "dark_green", "bold": true },
+      "label": { "text": "Add / Remove Donation", "color": "green", "bold": true },
+      "width": 180,
       "action": { "type": "show_dialog", "dialog": "elmulti:donation" }
     },
     {
       "label": { "text": "Select Active Milestone", "color": "gold", "bold": true },
+      "width": 180,
       "action": { "type": "run_command", "command": "trigger milestones set 1" }
     },
     {
-      "label": { "text": "Get Milestone Book", "color": "yellow" },
-      "action": { "type": "run_command", "command": "trigger elmulti_book set 1" }
-    },
-    {
-      "label": { "text": "Save / Update Book", "color": "aqua" },
-      "action": { "type": "run_command", "command": "trigger elmulti_book set 2" }
-    },
-    {
-      "label": { "text": "Toggle Personal / Global", "color": "white" },
+      "label": { "text": "Swap Personal / Global Display", "color": "yellow" },
+      "width": 180,
       "action": { "type": "run_command", "command": "trigger elmulti_view set 1" }
     },    
     {
-      "label": { "text": "Switch Goal / Stretch", "color": "light_purple" },
+      "label": { "text": "Swap Goal / Stretch Text", "color": "yellow" },
+      "width": 180,
       "action": { "type": "run_command", "command": "trigger elmulti_goal_mode set 1" }
     },
     {
+      "label": { "text": "Get Milestone Book", "color": "#B59CFF" },
+      "width": 180,
+      "action": { "type": "run_command", "command": "trigger elmulti_book set 1" }
+    },
+    {
+      "label": { "text": "Save / Update Book", "color": "#a084f3" },
+      "width": 180,
+      "action": { "type": "run_command", "command": "trigger elmulti_book set 2" }
+    },
+    {
       "label": { "text": "Choose Fundraiser Color", "color": "aqua" },
+      "width": 180,
       "tooltip": { "text": "Each Player has to be on their own color (Minecraft team, technically)\n in order to have a personal total on screen.", "color": "yellow" },
       "action": { "type": "show_dialog", "dialog": "elmulti:onboarding" }
     },
     {
-      "label": { "text": "Leave Fundraiser Color", "color": "red" },
-      "tooltip": { "text": "Leaving the color will remove all your milestones and totals permanently!.", "color": "red" },
-      "action": { "type": "run_command", "command": "trigger elmulti_leave set 1" }
+      "label": { "text": "Leave Fundraiser Color", "color": "white" },
+      "width": 180,
+      "action": { "type": "show_dialog", "dialog": "elmulti:leave_confirm" }
     },
     {
-      "label": { "text": "Admin Settings (OP)", "color": "gray" },
+      "label": { "text": "Solo Fundraiser Settings", "color": "light_purple" },
+      "width": 180,
+      "tooltip": [
+        { "text": "Options for when you're the only fundraiser on a server.", "color": "white" },
+        { "text": "\nLets you hide the sidebar from non-fundraisers.", "color": "gray" }
+      ],
+      "action": { "type": "show_dialog", "dialog": "elmulti:solo_settings" }
+    },
+    {
+      "label": { "text": "Admin / Group Settings (OP)", "color": "gray" },
+      "width": 180,
       "tooltip": [
         { "text": "Requires Admin Tag", "color": "red" },
-        { "text": "\nOPs can get this tag by running:\n", "color": "white" },
+        { "text": "\nOPs can get access to this by running:\n", "color": "white" },
         { "text": "/function elmulti:admin/grant_admin", "color": "gold" }
       ],      
       "action": { "type": "run_command", "command": "trigger elmulti_admin set 1" }

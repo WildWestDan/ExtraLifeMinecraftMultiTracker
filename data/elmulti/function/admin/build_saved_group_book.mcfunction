@@ -13,4 +13,4 @@ execute if score #exp_i elmulti_const < #saved_len elmulti_const run function el
 # Spawn the pre-filled Group Book
 function elmulti:admin/give_prefilled_group_book with storage elmulti:temp export
 
-tellraw @s [{"text":"[EL Admin] ","color":"aqua"},{"text":"Given your saved Group Milestone Book! Edit any page, hold it, and click ","color":"white"},{"text":"[Save Group Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti_admin set 2"}},{"text":" to update.","color":"white"}]
+tellraw @s [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"Given your saved Group Milestone Book! Edit any page, hold it, and click ","color":"white"},{"text":"[Save Group Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti_admin set 2"}},{"text":" to update.","color":"white"}]

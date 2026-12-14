@@ -19,4 +19,4 @@ execute if score #exp_i elmulti_const < #saved_len elmulti_const run function el
 # Spawn the pre-filled book via macro
 function elmulti:books/give_prefilled_book with storage elmulti:temp export
 
-tellraw @s [{"text":"[EL Multi-Tracker] ","color":"aqua"},{"text":"Given your saved Milestone Book! Edit any page, hold it, and click ","color":"white"},{"text":"[Save Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti_book set 2"}},{"text":" to update.","color":"white"}]
+tellraw @s [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"Given your saved Milestone Book! Edit any page, hold it, and click ","color":"white"},{"text":"[Save Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti_book set 2"}},{"text":" to update.","color":"white"}]

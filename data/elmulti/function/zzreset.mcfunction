@@ -50,7 +50,7 @@ scoreboard objectives remove elmulti_claim
 scoreboard objectives remove elmulti_book
 scoreboard objectives remove elmulti_view
 scoreboard objectives remove elmulti_goal_mode
-scoreboard objectives remove elmulti_leave
+scoreboard objectives remove elmulti_solo
 
 # Remove tags & storage
 tag @a remove elmulti_active
@@ -62,4 +62,4 @@ data remove storage elmulti:players data
 data remove storage elmulti:global data
 data remove storage elmulti:temp data
 
-tellraw @a [{"text":"[EL Multi-Tracker] ","color":"red","bold":true},{"text":"All scoreboards, teams, and data have been wiped. Run /reload to start fresh.","color":"yellow"}]
+tellraw @a [{"text":"<Extra Life Tracker> ","color":"red"},{"text":"All scoreboards, teams, and data have been wiped. Run /reload to start fresh.","color":"yellow"}]

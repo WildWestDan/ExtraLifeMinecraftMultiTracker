@@ -1,2 +1,2 @@
 tag @s add elmulti_admin
-tellraw @s [{"text":"[EL Admin] ","color":"aqua"},{"text":"You now have EL Multi-Tracker admin access.","color":"white"}]
+tellraw @s [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"You now have <Extra Life Tracker> access.","color":"white"}]

@@ -1,4 +1,4 @@
-execute unless items entity @s weapon.mainhand minecraft:writable_book run tellraw @s [{"text":"[EL Admin] ","color":"red"},{"text":"Hold the Group Milestone Book & Quill in your main hand first!","color":"white"}]
+execute unless items entity @s weapon.mainhand minecraft:writable_book run tellraw @s [{"text":"<Extra Life Tracker> ","color":"red"},{"text":"Hold the Group Milestone Book & Quill in your main hand first!","color":"white"}]
 execute unless items entity @s weapon.mainhand minecraft:writable_book run return 0
 
 data remove storage elmulti:temp book
@@ -26,4 +26,4 @@ scoreboard players set @s elmulti_admin 200
 function elmulti:admin/select_group_milestone
 scoreboard players reset @s elmulti_admin
 
-tellraw @s [{"text":"[EL Admin] ","color":"dark_green"},{"text":"Group goals & milestones saved! ","color":"white"},{"text":"[Pick Group Milestone]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti_admin set 3"}}]
+tellraw @s [{"text":"<Extra Life Tracker> ","color":"dark_green"},{"text":"Group goals & milestones saved! ","color":"white"},{"text":"[Pick Group Milestone]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti_admin set 3"}}]

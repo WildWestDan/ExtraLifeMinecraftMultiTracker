@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Solo Settings", "color": "aqua" },
+  "columns": 2,
+  "actions": [
+    {
+      "label": { "text": "Show Global Sidebar", "color": "dark_green" },
+      "width": 160,
+      "tooltip": [
+        { "text": "Shows the Group Sidebar to everyone on the server who hasn't claimed a color.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_solo set 1" }
+    },
+    {
+      "label": { "text": "Hide Global Sidebar", "color": "red" },
+      "width": 160,
+      "tooltip": [
+        { "text": "Hides the sidebar for everyone else on the server while you're the only fundraiser.", "color": "white" },
+        { "text": "\n(Your personal sidebar stays visible to you.)", "color": "gray" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_solo set 2" }
+    }
+  ],
+  "exit_action": {
+    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "width": 160,
+    "action": { "type": "show_dialog", "dialog": "elmulti:main_menu" }
+  }
+}

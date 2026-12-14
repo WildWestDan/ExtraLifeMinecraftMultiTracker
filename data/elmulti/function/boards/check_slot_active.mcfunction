@@ -1,0 +1,1 @@
+$execute if score #slot_$(id) elmulti_slots matches 1 run scoreboard players add #active_count elmulti_const 1

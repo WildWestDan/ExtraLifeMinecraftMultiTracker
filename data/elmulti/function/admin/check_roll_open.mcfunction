@@ -1,0 +1,1 @@
+$execute unless score #slot_$(id) elmulti_slots matches 1 run scoreboard players set #found_open elmulti_const 1

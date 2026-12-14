@@ -10,4 +10,4 @@ execute if entity @s[tag=elmulti_global_view] run return 1
 # Otherwise -> switch to Global View
 team leave @s
 tag @s add elmulti_global_view
-tellraw @s [{"text":"[EL Multi-Tracker] ","color":"aqua"},{"text":"Switched to ","color":"white"},{"text":"Global Sidebar","color":"yellow"},{"text":". ","color":"white"},{"text":"[Back to Personal]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti_view set 1"}}]
+tellraw @s [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"Switched to ","color":"white"},{"text":"Global Sidebar","color":"yellow"},{"text":". ","color":"white"},{"text":"[Back to Personal]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti_view set 1"}}]

@@ -13,7 +13,7 @@
     {
       "type": "minecraft:text",
       "key": "cents",
-      "label": { "text": "Cents (2 Digits: 00-99)", "color": "aqua" },
+      "label": { "text": "Cents (MUST be 2 Digits: 00-99)", "color": "aqua" },
       "initial": "00",
       "max_length": 2
     }

@@ -3,7 +3,6 @@ scoreboard objectives add elmulti_global dummy {"text":"EXTRA LIFE","color":"yel
 scoreboard objectives add elmulti_const dummy
 scoreboard objectives add elmulti_slots dummy
 scoreboard objectives add elmulti_player dummy
-scoreboard objectives add elmulti_leave_game minecraft.custom:minecraft.leave_game
 
 
 # 16 Personal Team Scoreboards
@@ -39,6 +38,7 @@ scoreboard objectives add elmulti_book trigger
 scoreboard objectives add elmulti_view trigger
 scoreboard objectives add elmulti_goal_mode trigger
 scoreboard objectives add elmulti_leave trigger
+scoreboard objectives add elmulti_solo trigger
 
 # ------------ 16 COLORED TEAMS ------------
 team add elmulti_p1 "EL Aqua"
@@ -113,6 +113,6 @@ data modify storage elmulti:boards all set value [ \
   {id: 16, obj: "elmulti_p16", team: "elmulti_p16", color: "black", label: "Black"} \
 ]
 
-tellraw @a [{"text":"[EL Multi-Tracker] ","color":"aqua","bold":true},{"text":"Loaded! Type ","color":"white"},{"text":"/trigger elmulti","color":"yellow","bold":true},{"text":" to open the menu.","color":"white"}]
+execute unless score #initialized elmulti_const matches 1 run tellraw @a[scores={}] [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"Welcome to the Extra Life Tracker! An admin must run ","color":"white"},{"text":"[Initialize]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/function elmulti:init"}},{"text":" before anything other than that yellow text on the right works!","color":"white"}]
 
-execute unless score #initialized elmulti_const matches 1 run tellraw @a[scores={}] [{"text":"[Setup] ","color":"gold","bold":true},{"text":"Admin must run ","color":"white"},{"text":"[INITIALIZE]","color":"green","bold":true,"click_event":{"action":"run_command","command":"/function elmulti:init"}}]
+tellraw @a [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"Loaded!","color":"green"}]

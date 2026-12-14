@@ -1,30 +1,38 @@
 {
   "type": "minecraft:multi_action",
-  "title": { "text": "EL Multi-Tracker Admin", "color": "red" },
+  "title": { "text": "Extra Life Admin", "color": "red" },
   "columns": 2,
   "actions": [
     {
-      "label": { "text": "Get Group Milestone Book", "color": "yellow" },
-      "width": 180,
-      "action": { "type": "run_command", "command": "trigger elmulti_admin set 6" }
-    },
-    {
-      "label": { "text": "Save / Update Group Book", "color": "aqua", "bold": true },
-      "width": 180,
-      "action": { "type": "run_command", "command": "trigger elmulti_admin set 2" }
-    },
-    {
-      "label": { "text": "Pick Group Milestone", "color": "gold", "bold": true },
+      "label": { "text": "Pick Group Milestone", "color": "gold" },
       "width": 180,
       "action": { "type": "run_command", "command": "trigger elmulti_admin set 3" }
     },
     {
-      "label": { "text": "Switch Group Goal / Stretch", "color": "light_purple" },
+      "label": { "text": "Switch Group Goal / Stretch", "color": "yellow" },
       "width": 180,
       "action": { "type": "run_command", "command": "trigger elmulti_admin set 4" }
+    },    
+    {
+      "label": { "text": "Get Group Milestone Book", "color": "#a084f3" },
+      "width": 180,
+      "action": { "type": "run_command", "command": "trigger elmulti_admin set 6" }
     },
     {
-      "label": { "text": "Free a Player Team Slot", "color": "yellow" },
+      "label": { "text": "Save / Update Group Book", "color": "#a084f3" },
+      "width": 180,
+      "action": { "type": "run_command", "command": "trigger elmulti_admin set 2" }
+    },
+    {
+      "label": { "text": "Randomize Colors", "color": "aqua" },
+      "width": 180,
+      "tooltip": [
+        { "text": "Assigns a random open color to every online player who doesn't have one yet.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger elmulti_admin set 8" }
+    },    
+    {
+      "label": { "text": "Clear a Player Color", "color": "white" },
       "width": 180,
       "action": { "type": "show_dialog", "dialog": "elmulti:admin_free_slot" }
     },

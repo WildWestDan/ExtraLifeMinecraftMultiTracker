@@ -1,4 +1,4 @@
-execute unless entity @s[tag=elmulti_active] run tellraw @s [{"text":"[EL Multi-Tracker] ","color":"red"},{"text":"Claim a team color first using ","color":"white"},{"text":"[/trigger elmulti]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti"}},{"text":".","color":"white"}]
+execute unless entity @s[tag=elmulti_active] run tellraw @s [{"text":"<Extra Life Tracker> ","color":"red"},{"text":"Claim a team color first by ","color":"white"},{"text":"[Clicking Here]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti"}},{"text":".","color":"white"}]
 execute unless entity @s[tag=elmulti_active] run scoreboard players reset @s dono_add
 execute unless entity @s[tag=elmulti_active] run return 0
 

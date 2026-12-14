@@ -1,7 +1,5 @@
-# Welcome & Welcome Back Messages (only after initialization)
+# Welcome Message (only after initialization)
 execute as @a[tag=!elmulti_joined] if score #initialized elmulti_const matches 1 run function elmulti:onboarding/welcome_new
-execute as @a[scores={elmulti_leave_game=1..}] if score #initialized elmulti_const matches 1 run function elmulti:onboarding/welcome_back
-scoreboard players reset @a[scores={elmulti_leave_game=1..}] elmulti_leave_game
 
 # Main Menu Trigger (/trigger elmulti)
 execute as @a[scores={elmulti=1..}] run function elmulti:onboarding/open_menu
@@ -52,6 +50,12 @@ execute as @a[scores={elmulti_leave=1..}] run function elmulti:onboarding/leave_
 scoreboard players reset @a elmulti_leave
 scoreboard players enable @a elmulti_leave
 
+# Solo Settings (1 = Show Global Sidebar, 2 = Hide Global Sidebar)
+execute as @a[scores={elmulti_solo=1}] run function elmulti:boards/show_global_sidebar
+execute as @a[scores={elmulti_solo=2}] run function elmulti:boards/hide_global_sidebar
+scoreboard players reset @a elmulti_solo
+scoreboard players enable @a elmulti_solo
+
 # Admin Menu & Actions (Admin tag only)
 execute as @a[tag=elmulti_admin,scores={elmulti_admin=1}] run dialog show @s elmulti:admin_menu
 execute as @a[tag=elmulti_admin,scores={elmulti_admin=2}] run function elmulti:admin/import_group_book
@@ -59,7 +63,10 @@ execute as @a[tag=elmulti_admin,scores={elmulti_admin=3}] run function elmulti:a
 execute as @a[tag=elmulti_admin,scores={elmulti_admin=4}] run function elmulti:admin/toggle_group_goal
 execute as @a[tag=elmulti_admin,scores={elmulti_admin=5}] run function elmulti:init
 execute as @a[tag=elmulti_admin,scores={elmulti_admin=6}] run function elmulti:admin/give_group_book
+execute as @a[tag=elmulti_admin,scores={elmulti_admin=8}] run function elmulti:admin/randomize_colors
 execute as @a[tag=elmulti_admin,scores={elmulti_admin=101..116}] run function elmulti:admin/free_slot
+execute as @a[tag=elmulti_admin,scores={elmulti_admin=199}] run function elmulti:admin/clear_all_colors
+
 execute as @a[tag=elmulti_admin,scores={elmulti_admin=200..}] run function elmulti:admin/select_group_milestone
 scoreboard players reset @a elmulti_admin
 scoreboard players enable @a[tag=elmulti_admin] elmulti_admin

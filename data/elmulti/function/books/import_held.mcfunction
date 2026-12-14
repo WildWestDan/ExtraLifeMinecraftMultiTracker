@@ -1,8 +1,8 @@
-execute unless entity @s[tag=elmulti_active] run tellraw @s [{"text":"[EL Multi-Tracker] ","color":"red"},{"text":"Claim a team color first using ","color":"white"},{"text":"[/trigger elmulti]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti"}},{"text":".","color":"white"}]
+execute unless entity @s[tag=elmulti_active] run tellraw @s [{"text":"<Extra Life Tracker> ","color":"red"},{"text":"Claim a fundraising color first using ","color":"white"},{"text":"[/trigger elmulti]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti"}},{"text":".","color":"white"}]
 execute unless entity @s[tag=elmulti_active] run return 0
 
 # Verify player is holding a Book & Quill in mainhand
-execute unless items entity @s weapon.mainhand minecraft:writable_book run tellraw @s [{"text":"[EL Multi-Tracker] ","color":"red"},{"text":"Hold your Milestone Book & Quill in your main hand first!","color":"white"}]
+execute unless items entity @s weapon.mainhand minecraft:writable_book run tellraw @s [{"text":"<Extra Life Tracker> ","color":"red"},{"text":"Hold your Milestone Book & Quill in your main hand first!","color":"white"}]
 execute unless items entity @s weapon.mainhand minecraft:writable_book run return 0
 
 # Copy pages from held book into temporary storage
@@ -11,7 +11,7 @@ data modify storage elmulti:temp book.pages set from entity @s SelectedItem.comp
 
 # Check that at least Page 1 exists
 execute store result score #page_count elmulti_const run data get storage elmulti:temp book.pages
-execute if score #page_count elmulti_const matches 0 run tellraw @s [{"text":"[EL Multi-Tracker] ","color":"red"},{"text":"Your book is empty!","color":"white"}]
+execute if score #page_count elmulti_const matches 0 run tellraw @s [{"text":"<Extra Life Tracker> ","color":"red"},{"text":"Your book is empty!","color":"white"}]
 execute if score #page_count elmulti_const matches 0 run return 0
 
 # Store player's slot ID (1..16)
@@ -36,4 +36,4 @@ scoreboard players set @s milestones 2
 function elmulti:milestones/select_milestone
 scoreboard players reset @s milestones
 
-tellraw @s [{"text":"[EL Multi-Tracker] ","color":"dark_green"},{"text":"Milestones & goals imported from your book! ","color":"white"},{"text":"[Pick Active Milestone]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger milestones set 1"}}]
+tellraw @s [{"text":"<Extra Life Tracker> ","color":"dark_green"},{"text":"Nice work! Your Milestones & goals magically went from your book to the scoreboard on your right! If you want to select a different lilestone as the top one in that list, click here: ","color":"white"},{"text":"[Pick Active Milestone]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger milestones set 1"}}]

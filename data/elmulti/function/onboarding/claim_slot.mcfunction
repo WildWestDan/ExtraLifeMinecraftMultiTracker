@@ -1,5 +1,5 @@
 # Double check that player isn't already on a team
-execute if entity @s[tag=elmulti_active] run tellraw @s [{"text":"[EL Multi-Tracker] ","color":"red"},{"text":"You already have a team! Leave your current team first if you want to switch colors.","color":"white"}]
+execute if entity @s[tag=elmulti_active] run tellraw @s [{"text":"<Extra Life Tracker> ","color":"red"},{"text":"You already have a color! Leave your current color first if you want to switch colors.","color":"white"}]
 execute if entity @s[tag=elmulti_active] run return 0
 
 # Copy requested slot (1..16)
