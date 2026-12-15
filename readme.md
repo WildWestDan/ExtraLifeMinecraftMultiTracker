@@ -2,7 +2,7 @@
 
 # Extra Life Multiplayer Tracker
 
-A Minecraft datapack designed for 1-16 players to get your Extra Life campaign total and milestones into your Minecraft worlds scoreboard system!
+A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your Extra Life campaign total and milestones into your Minecraft worlds scoreboard system! There are no OP permissions required after setup, works automatically in group or solo mode and handles dollars and cents.
 
 ## Features
 * **Group Display:** a server-wide Group Display that calculates all individual totals into a server-wide total. You can also create server-wide milestones for fun challenges or events when the group total grows!
@@ -42,7 +42,7 @@ A Minecraft datapack designed for 1-16 players to get your Extra Life campaign t
 ![Initial setup menu with three buttons to let players choose what mode they want to use the datapack in](https://github.com/user-attachments/assets/61ae9c1f-9005-45b0-845d-a82359bf0c8e)
 
 ### - Choose Your Color (team)
-- From the main menu (`/trigger ExtraLifeMMT` or one of the add-on methods) select "Personal Config."
+- From the main menu (`/trigger ExtraLifeMMT` or one of the add-on methods listed below) select "Personal Config."
 ![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/88d0bfcb-1cb3-4563-92a8-76257db7917e)
 - Select "Choose Fundraiser Color."
 ![The Personal Config menu that lets you choose/remove a fundraiser color or create/edit milestones and more.](https://github.com/user-attachments/assets/7481862e-382c-4424-8105-60b90f284736)
