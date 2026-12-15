@@ -1,0 +1,1 @@
+$scoreboard objectives setdisplay sidebar.team.$(color) mmt_blank

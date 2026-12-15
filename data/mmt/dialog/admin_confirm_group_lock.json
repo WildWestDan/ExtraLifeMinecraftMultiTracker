@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:confirmation",
+  "title": { "text": "Switch to Group Mode?", "color": "gold" },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        { "text": "Warning:\n\n", "color": "yellow" },
+        { "text": "By creating group milestones, it will turn the tracker into ", "color": "white", "bold": false },
+        { "text": "Group Mode", "color": "aqua" },
+        { "text": " even if there is only 1 (or 0) players currently with their own colors.\n\nThis means that if multiple fundraisers join and then leave until there's only 1, you won't be able to remove the group display from the tracker.", "color": "white" }
+      ]
+    }
+  ],
+  "yes": {
+    "label": { "text": "Confirm & Get Book", "color": "green", "bold": true },
+    "action": { "type": "run_command", "command": "trigger mmt_admin set 9" }
+  },
+  "no": {
+    "label": { "text": "Cancel", "color": "gray" },
+    "action": { "type": "show_dialog", "dialog": "mmt:group_menu" }
+  }
+}

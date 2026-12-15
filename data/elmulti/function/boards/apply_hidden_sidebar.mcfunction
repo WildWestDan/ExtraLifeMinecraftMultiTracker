@@ -1,1 +1,0 @@
-$scoreboard objectives setdisplay sidebar.team.$(color) elmulti_blank

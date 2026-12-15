@@ -1,1 +1,0 @@
-$data modify storage elmulti:temp split.rch set string storage elmulti:temp split.rest $(rstart) $(rend)

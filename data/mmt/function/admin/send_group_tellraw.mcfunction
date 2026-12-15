@@ -1,0 +1,1 @@
+$tellraw @s [{"text":"[$(amt)] ","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger mmt_admin set $(trig)"}}]

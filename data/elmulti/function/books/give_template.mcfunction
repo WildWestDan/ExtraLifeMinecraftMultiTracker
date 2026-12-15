@@ -1,9 +1,0 @@
-# Check if player has an active slot
-execute if entity @s[tag=elmulti_active] store result storage elmulti:temp export.id int 1 run scoreboard players get @s elmulti_player
-execute if entity @s[tag=elmulti_active] run function elmulti:books/check_saved_book with storage elmulti:temp export
-execute if entity @s[tag=elmulti_active] if score #has_saved elmulti_const matches 1 run return 1
-
-# Starter Player Book (fits cleanly with no scrollbar)
-give @s writable_book[custom_name={"color":"aqua","italic":false,"text":"Extra Life Personal Milestone Book"},writable_book_content={pages:[{raw:"$250\n$500\n\n  ---- This Page ----\n         Line 1:\n     Campaign Goal\n         Line 2:\n      Stretch Goal\n       (Optional)\n\n  ---- Pages 2+ ----\n       Milestones\n     (1 per page)"},{raw:"$50\nPut on silly hat\n\n --- Page Format ---\n          Line 1:\n     Dollar Amount\n          Line 2:\n      Description\n\n Top two lines on each   page need to match    this format EXACTLY!"},{raw:"$150\nWear Onsie to Work \n\n--- Example Page ---\n          Line 1:\n     Dollar Amount\n          Line 2:\n      Description\n\nAdd as many pages as         you want!\n\n Anything below line 2       doesn't matter"},{raw:"$250\nShave Head\n\n--- Example Page ---\n          Line 1:\n     Dollar Amount\n          Line 2:\n      Description\n\n Three Milestones will       show at a time!\n\n  Empty Pages delete     when book is closed"}]}] 1
-
-tellraw @s [{"text":"<Extra Life Tracker> ","color":"aqua"},{"text":"I just gave you a Personal Milestone Book! Edit it, then hold it in your main hand, and click ","color":"white"},{"text":"[Save Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger elmulti_book set 2"}},{"text":" (Also available from the Main Menu) to set your Goals and Milestones.","color":"white"}]

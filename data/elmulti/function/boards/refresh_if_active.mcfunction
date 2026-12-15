@@ -1,1 +1,0 @@
-$execute if score #slot_$(id) elmulti_slots matches 1 run function elmulti:donos/calc_personal_display with storage elmulti:temp pd

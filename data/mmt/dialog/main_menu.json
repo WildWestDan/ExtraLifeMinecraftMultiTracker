@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Extra Life Minecraft Multi Tracker", "color": "aqua" },
+  "columns": 2,
+  "actions": [
+    {
+      "label": { "text": "Add / Remove Donation", "color": "green", "bold": true },
+      "width": 180,
+      "action": { "type": "show_dialog", "dialog": "mmt:donation" }
+    },
+    {
+      "label": { "text": "Select Visible Milestones", "color": "gold", "bold": true },
+      "tooltip": [
+        { "text": "Choose which milestone appears at the top of your sidebar.", "color": "white" }
+      ],
+      "width": 180,
+      "action": { "type": "run_command", "command": "trigger milestones set 1" }
+    },
+    {
+      "label": { "text": "Personal Display", "color": "yellow" },
+      "tooltip": [
+        { "text": "Shows your personal fundraiser sidebar.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mmt_view set 1" }
+    },
+    {
+      "label": { "text": "Global Display", "color": "yellow" },
+      "tooltip": [
+        { "text": "Switches your sidebar to view the server-wide Group Tracker.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mmt_view set 2" }
+    },
+    {
+      "label": { "text": "Hide Your Display", "color": "yellow" },
+      "tooltip": [
+        { "text": "Hides the fundraiser sidebar from your own screen.", "color": "white" },
+        { "text": "\nClick Personal or Global Display to bring it back.", "color": "gray" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mmt_view set 3" }
+    },
+    {
+      "label": { "text": "Swap Goal / Stretch", "color": "yellow" },
+      "tooltip": [
+        { "text": "Manually switches the bottom line between your Campaign Goal and Stretch Goal.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mmt_goal_mode set 1" }
+    },
+    {
+      "label": { "text": "Personal Config", "color": "gray" },
+      "tooltip": [
+        { "text": "Set up your fundraiser color, edit your Milestones, or adjust group settings.", "color": "white" }
+      ],
+      "action": { "type": "show_dialog", "dialog": "mmt:config_menu" }
+    },
+    {
+      "label": { "text": "Group Config (OP)", "color": "gray" },
+      "tooltip": [
+        { "text": "Requires Admin Tag", "color": "red" },
+        { "text": "\nOPs can get access to this by running:\n", "color": "white" },
+        { "text": "/function mmt:admin/grant_admin", "color": "gold" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mmt_admin set 1" }
+    }
+  ]
+}

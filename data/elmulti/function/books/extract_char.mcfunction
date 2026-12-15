@@ -1,1 +1,0 @@
-$data modify storage elmulti:temp split.ch set string storage elmulti:temp split.raw $(start) $(end)

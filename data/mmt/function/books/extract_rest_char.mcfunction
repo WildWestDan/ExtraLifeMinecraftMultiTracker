@@ -1,0 +1,1 @@
+$data modify storage mmt:temp split.rch set string storage mmt:temp split.rest $(rstart) $(rend)

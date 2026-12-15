@@ -1,2 +1,0 @@
-$execute if score #is_group_mode elmulti_const matches 0 run scoreboard players display name .PersonalTotal elmulti_p$(id) [{"text":"Current Total: ","color":"aqua"},{"text":"$$(dol).$(pad)$(cnt)","color":"dark_green"}]
-$execute if score #is_group_mode elmulti_const matches 1 run scoreboard players display name .PersonalTotal elmulti_p$(id) [{"text":"Personal: ","color":"aqua"},{"text":"$$(dol).$(pad)$(cnt)","color":"dark_green"}]

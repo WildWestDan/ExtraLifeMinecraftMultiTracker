@@ -1,0 +1,1 @@
+tellraw @s [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"Staying in Group Mode.","color":"white"}]

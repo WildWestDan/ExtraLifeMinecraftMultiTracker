@@ -1,1 +1,0 @@
-tellraw @s [{"text":"Extra Life Admin: ","color":"aqua"},{"text":"Staying in Group Mode.","color":"white"}]
