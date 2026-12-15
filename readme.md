@@ -11,6 +11,7 @@ A Minecraft datapack designed for 1-16 players to get your Extra Life campaign t
 ## Features
 * **Group Display:** a server-wide Group Display that calculates all individual totals into a server-wide total. You can also create server-wide milestones for fun challenges or events when the group total grows!
 * **16 Customizable Player Displays:** 16 Individual Player Displays showing each fundraisers current campaign total, campaign goal, and upcoming milestones, with options for stretch goals as well.
+  * **NOTE:** *Due to Minecraft limitations, if you're in "Group & Individual" mode, then each participant has to choose a color for themselves. We are using the "team' system in Minecraft to make this work, so your name will change color in chat, in the tab menu and above your head for anyone who is fundraising. I did add a "give all players a random color" button to prevent arguments over purple...I mean any colors.*
 * **Stretch Goal Support:** Full support for stretch goals on top of your regular campaign goal, so people can see what's coming up even if you hit your goal before the year is out!
 * **Simple Controls:** On screen buttons and clickable chat messages to log donations, update milestones, change displays and more.
 * **Manual Control:** This datapack does NOT work in conjunction with DonorDrive or Tiltify. You will need to update your totals and milestones yourself. Plenty of room to edit mistakes though!
@@ -30,20 +31,24 @@ A Minecraft datapack designed for 1-16 players to get your Extra Life campaign t
 ![Minecraft warning message when loading a singleplayer world that uses the dialog feature](https://github.com/user-attachments/assets/3cae02b7-36bb-4376-847f-634d73d4606a)
 
 ## Configuration
-- After restart, log into to your singleplayer world or server and type `/reload` *(you must have commands enabled on singleplayer or be OP on the server)*.
+### - Initialization
+- After restart, log into to your singleplayer world or server and type `/reload`
+  - *You must have commands enabled on a singleplayer world or be OP on a server*.
 - Click the [Initialize] text in the chat window to run the initial setup function for the datapack.
 ![Minecraft chat message with the Initialize text button](https://github.com/user-attachments/assets/e19703b3-a792-45e0-88b3-c8664c3b93c8)
 - Confirm the command execution (mmt:init) to actually start the initialize
   - *This is the part that requires op on the server. Regular server members can't run functions directly. Once the initialization is complete everything else is done with triggers which are open to all players. The more you know!*
 ![Command Execution warning with Run Command and Back buttons.](https://github.com/user-attachments/assets/5a3c4c07-74ba-4505-b119-a405d709c201)
 - Next decide which mode you are planning to use the tracker in.
-  - Are you a solo fundraiser on a singleplayer world, or the only one fundraising on a multiplayer server? Choose "Solo Fundraiser" and you'll be able to see your own totals and milestones etc. but no one else on the server needs to!
-  - Are you a server full of Extra Lifers all working towards one goal but you don't care about seeing your own campaign information? Choose "Group Total Only" and there's only one global display that everyone shares.
-  - Are you a server full of Extra Lifers and you have a group goal but ALSO want to have your own campaign information right in front of you? Choose "Group & Individual Displays" to be able to switch back and forth between looking at your own campaign information, the group information, or nothing at all. All without affecting what the other fundraisers are showing!
+  - Are you a *solo fundraiser* on a singleplayer world, or the only one fundraising on a multiplayer server? Choose "Solo Fundraiser" and you'll be able to see your own totals and milestones etc. but no one else on the server needs to!
+  - Are you a server full of Extra Lifers *all working towards one goal* but you don't care about seeing your own campaign information? Choose "Group Total Only" and there's only one global display that everyone shares.
+  - Are you a server full of Extra Lifers and you have a group goal but *ALSO* want to have your own campaign information right in front of you? Choose "Group & Individual Displays" to be able to switch back and forth between looking at your own campaign information, the group information, or nothing at all. All without affecting what the other fundraisers are showing!
 ![Initial setup menu with three buttons to let players choose what mode they want to use the datapack in](https://github.com/user-attachments/assets/61ae9c1f-9005-45b0-845d-a82359bf0c8e)
-- Next it's time to set up your own campaign information.
+### - Your Campaign Information
+- From the main menu (`/trigger ExtraLifeMMT` or one of the add-on methods) select "Personal Config."
+![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/88d0bfcb-1cb3-4563-92a8-76257db7917e)
 
-
+![The Personal Config menu that lets you choose/remove a fundraiser color or create/edit milestones and more.](https://github.com/user-attachments/assets/7481862e-382c-4424-8105-60b90f284736)
 
 ![]()
 
