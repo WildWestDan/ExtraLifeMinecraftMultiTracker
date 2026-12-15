@@ -26,8 +26,7 @@ A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your 
 
 ![Minecraft warning message when loading a singleplayer world that uses the dialog feature](https://github.com/user-attachments/assets/3cae02b7-36bb-4376-847f-634d73d4606a)
 
-## Configuration
-### - Initialization
+## Initial Configuration (Initialization)
 - After restart, log into to your singleplayer world or server and type `/reload`
   - *You must have commands enabled on a singleplayer world or be OP on a server*.
 - Click the [Initialize] text in the chat window to run the initial setup function for the datapack.
@@ -41,6 +40,7 @@ A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your 
   - Are you a server full of Extra Lifers and you have a group goal but *ALSO* want to have your own campaign information right in front of you? Choose "Group & Individual Displays" to be able to switch back and forth between looking at your own campaign information, the group information, or nothing at all. All without affecting what the other fundraisers are showing!
 ![Initial setup menu with three buttons to let players choose what mode they want to use the datapack in](https://github.com/user-attachments/assets/61ae9c1f-9005-45b0-845d-a82359bf0c8e)
 
+## User Guide (Configuration and In-Game Usage)
 ### - Choose Your Color (team)
 - From the main menu (`/trigger ExtraLifeMMT` or one of the add-on methods listed below) select "Personal Config."
 ![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/88d0bfcb-1cb3-4563-92a8-76257db7917e)
@@ -52,13 +52,15 @@ A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your 
   - **NOTE:** *Removing your color will delete all your campaign data, so try a few colors before getting too far down the next steps!*
 ![The Choose Your Team Color menu with one button for all 16 Minecraft color options.](https://github.com/user-attachments/assets/1232403f-48fe-4c8e-9e0f-466fa5da1e21)
 
-### - Set your Goals and Milestones
+### - Creating Your Goals and Milestones
 DO NOT SIGN THE BOOK
-*This next part is going to move into a written book. I cannot emphasize enough how much you DO NOT want to sign this book. If you sign the book, any typing and editing you put into that book was wasted and you'll have to do it again. I'm gonna say that again later.*
+
+*This next part is going to move into a written book. I cannot emphasize enough how much you DO NOT want to sign this book. If you sign the book, any typing and editing you put into that book was wasted and you'll have to do it again. I'm gonna say that again later. This process is the same for individual fundraisers goals & milestones and the server group goals & milestones as a whole. The only difference is which save button you push*
 - The datapack just dropped a partially filled out book as a template for how to set your goals, stretch goals *(optional)* and milestones *(optional)* into your inventory.
+
 - Open the book. You know you want to. Also you have to or we're not getting any further!
 
-![Page one of the personal milestones book. described in more detail below](https://github.com/user-attachments/assets/950c7ab2-dd70-40f4-8805-31a5af738cbb)
+![Page one of the personal milestones book. Described in more detail below](https://github.com/user-attachments/assets/950c7ab2-dd70-40f4-8805-31a5af738cbb)
 
 - The book is very specifically formatted to let the datapack read from it.
   - The top two lines on each page *MUST* be the same as what is in the book now.
@@ -67,7 +69,32 @@ DO NOT SIGN THE BOOK
   - The top line will always require a dollar sign ($) followed by numerals only. *(Sorry French-Canadian fundraisers, it can't be the other way around!)*
   - On the first page, the second line is the same format.
 
+![Page Two of either milestone book showing the first example milestone. Described in more detail below.](https://github.com/user-attachments/assets/5104dcd6-b189-4a06-a426-523dd8d109c2)
+
+- All the rest of the pages (Pages 2+) are for your Campaign Milestones. You enter one milestone per page in ascending order.
+  - The top line is your monetary milestone and will always require a dollar sign ($) followed by numerals only.
+  - The second line is a short description of what happens when you raise the amount of money from line 1.
+  - There's technically not a limit to how long you can make your description except the longer it is, the more screen space the display will take up.
+    - Generally try to fit it onto one line in the book and it won't be too obnoxious.
+  - Fill out as many milestones as you have (if any) on their own pages and then close it.
+ 
+ !! DO NOT SIGN THE BOOK !!
+
+ - If you still see the chat message with the "Save Book" text, you can simply click that and it will save whichever book you're working on.
 ![A Minecraft chat message with the Save Book text](https://github.com/user-attachments/assets/4afe0a9d-2214-4ab9-a176-1e3bb91cf894)
+
+- If that text has scrolled away, you can save from the `Main Menu > Personal Config` menu or the `Main Menu > Group Config (OP)` menu. The buttons are the same color on each.
+  - You can trash that book now. We'll see how to get it back in the next section.
+![The Personal Config menu with the Save/Update button](https://github.com/user-attachments/assets/09e2c8bf-15b2-47ee-b091-e8fae1a441ad)
+
+### Editing Your Goals & Milestones
+- In the image above, you see the "Create / Edit Milestones" button? Any time you want to change a goal, click that and the datapack will give you a new book with all your current goals and milestones pre-filled out. Follow the same steps to save your updates.
+  - **NOTE:** *Saving the book completely overwrites ALL goals and milestones, so don't just fill out one page trying to add it to the end of your current milestones.*
+ 
+!! I REALLY WANT YOU TO NOT SIGN THE BOOK !!
+
+### Choosing your Milestones
+
 
 ![]()
 
