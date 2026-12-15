@@ -116,4 +116,4 @@ data modify storage mmt:boards all set value [ \
 ]
 tellraw @a [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"Extra Life Minecraft Multi Tracker Loaded!","color":"green"}]
 tellraw @a {"text":"-----------------------------------","color":"gray"}
-execute unless score #initialized mmt_const matches 1 run tellraw @a[scores={}] [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"Hello, I'm the Extra Life Tracker. Right now I don't do much except put that yellow \"Extra Life\" text on the blank Didsplay on the side of your screen. If you're an admin, please click: ","color":"white"},{"text":"[Initialize]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/function mmt:init"}}]
+execute unless score #initialized mmt_const matches 1 run tellraw @a [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"Hello, I'm the Extra Life Tracker. Right now I don't do much except put that yellow \"Extra Life\" text on the blank Display on the side of your screen. If you're an admin, please click: ","color":"white"},{"text":"[Initialize]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/function mmt:init"}}]

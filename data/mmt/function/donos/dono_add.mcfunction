@@ -36,8 +36,4 @@ function mmt:admin/check_group_dono_goal
 execute if entity @s[tag=mmt_active] run function mmt:donos/update_personal_display
 function mmt:donos/update_group_display
 
-# Update Personal & Group Displays
-execute if entity @s[tag=mmt_active] run function mmt:donos/update_personal_display
-function mmt:donos/update_group_display
-
 scoreboard players reset @s mmt_dono_add

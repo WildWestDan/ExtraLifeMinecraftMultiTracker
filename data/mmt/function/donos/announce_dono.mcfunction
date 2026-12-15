@@ -1,2 +1,2 @@
 title @a title {"color":"aqua","text":"NEW DONATION"}
-$title @a subtitle [{"color":"gold","selector":"@s"},{"color":"white","text":" got a "},{"color":"dark_green","text":"$$(dol).$(pad)$(cnt)"},{"color":"white","text":" donation!"}]
+$title @a subtitle [{"color":"gold","selector":"@s"},{"color":"white","text":" got a "},{"color":"green","text":"$$(dol).$(pad)$(cnt)"},{"color":"white","text":" donation!"}]

@@ -20,7 +20,7 @@
   ],
   "actions": [
     {
-      "label": { "text": "Add Amount", "color": "dark_green" },
+      "label": { "text": "Add Amount", "color": "green" },
       "action": {
         "type": "dynamic/run_command",
         "template": "trigger mmt_dono_add set $(dollars)$(cents)"
