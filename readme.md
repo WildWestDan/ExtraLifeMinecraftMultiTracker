@@ -1,12 +1,8 @@
-<!--<p align="center">
-  <img. src="assets/logo.png" alt="Datapack Logo" width="200">
-</p>-->
+![An in-game screenshot of a donation alert with fundraising totals, goals, and milestones on the right side of the screen.](https://github.com/user-attachments/assets/12e3b876-06e7-4b2e-8b57-42edbbb3f7dd)
 
 # Extra Life Multiplayer Tracker
 
 A Minecraft datapack designed for 1-16 players to get your Extra Life campaign total and milestones into your Minecraft worlds scoreboard system!
-
-![A custom Minecraft scoreboard showing fundraising group and individual totals as well as Milestones and a campaign goal.](https://github.com/user-attachments/assets/a2b85571-b9e6-4d12-afd0-438b4df1aaf5)
 
 ## Features
 * **Group Display:** a server-wide Group Display that calculates all individual totals into a server-wide total. You can also create server-wide milestones for fun challenges or events when the group total grows!
@@ -44,11 +40,34 @@ A Minecraft datapack designed for 1-16 players to get your Extra Life campaign t
   - Are you a server full of Extra Lifers *all working towards one goal* but you don't care about seeing your own campaign information? Choose "Group Total Only" and there's only one global display that everyone shares.
   - Are you a server full of Extra Lifers and you have a group goal but *ALSO* want to have your own campaign information right in front of you? Choose "Group & Individual Displays" to be able to switch back and forth between looking at your own campaign information, the group information, or nothing at all. All without affecting what the other fundraisers are showing!
 ![Initial setup menu with three buttons to let players choose what mode they want to use the datapack in](https://github.com/user-attachments/assets/61ae9c1f-9005-45b0-845d-a82359bf0c8e)
-### - Your Campaign Information
+
+### - Choose Your Color (team)
 - From the main menu (`/trigger ExtraLifeMMT` or one of the add-on methods) select "Personal Config."
 ![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/88d0bfcb-1cb3-4563-92a8-76257db7917e)
-
+- Select "Choose Fundraiser Color."
 ![The Personal Config menu that lets you choose/remove a fundraiser color or create/edit milestones and more.](https://github.com/user-attachments/assets/7481862e-382c-4424-8105-60b90f284736)
+- Pick your favorite color that's not already taken.
+  - If you're a Solo Fundraiser on a multiplayer server, you can choose "White" so you don't stand out. Or stand out, I'm not your dad!
+  - There can only be one fundraiser per color. Some of these are easier to read than others, so there's a "Remove Fundraiser Color" there as well.
+  - **NOTE:** *Removing your color will delete all your campaign data, so try a few colors before getting too far down the next steps!*
+![The Choose Your Team Color menu with one button for all 16 Minecraft color options.](https://github.com/user-attachments/assets/1232403f-48fe-4c8e-9e0f-466fa5da1e21)
+
+### - Set your Goals and Milestones
+DO NOT SIGN THE BOOK
+*This next part is going to move into a written book. I cannot emphasize enough how much you DO NOT want to sign this book. If you sign the book, any typing and editing you put into that book was wasted and you'll have to do it again. I'm gonna say that again later.*
+- The datapack just dropped a partially filled out book as a template for how to set your goals, stretch goals *(optional)* and milestones *(optional)* into your inventory.
+- Open the book. You know you want to. Also you have to or we're not getting any further!
+
+![Page one of the personal milestones book. described in more detail below](https://github.com/user-attachments/assets/950c7ab2-dd70-40f4-8805-31a5af738cbb)
+
+- The book is very specifically formatted to let the datapack read from it.
+  - The top two lines on each page *MUST* be the same as what is in the book now.
+  - The first page is unique, but all other pages after that are exactly the same.
+  - This first page is for your overall campaign goal (how much you want to raise this year) on line 1 followed by your stretch goal, if you have one, on line 2.
+  - The top line will always require a dollar sign ($) followed by numerals only. *(Sorry French-Canadian fundraisers, it can't be the other way around!)*
+  - On the first page, the second line is the same format.
+
+![A Minecraft chat message with the Save Book text](https://github.com/user-attachments/assets/4afe0a9d-2214-4ab9-a176-1e3bb91cf894)
 
 ![]()
 
