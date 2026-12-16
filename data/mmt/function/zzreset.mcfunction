@@ -57,7 +57,7 @@ scoreboard objectives remove mmt_solo
 tag @a remove mmt_active
 tag @a remove mmt_global_view
 tag @a remove mmt_joined
-tag @a remove mmt_admin
+tag @a remove mmt_grant_group_config
 tag @a remove mmt_setup_pending
 data remove storage mmt:boards all
 data remove storage mmt:players p1

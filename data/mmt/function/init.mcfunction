@@ -1,5 +1,5 @@
 # Mark the player running this as an admin
-tag @s add mmt_admin
+tag @s add mmt_grant_group_config
 tag @s add mmt_setup_pending
 scoreboard players enable @s mmt_admin
 

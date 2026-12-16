@@ -1,6 +1,6 @@
 {
   "type": "minecraft:multi_action",
-  "title": { "text": "Group Settings", "color": "aqua" },
+  "title": { "text": "Group Config Menu", "color": "aqua" },
   "columns": 2,
   "actions": [
     {

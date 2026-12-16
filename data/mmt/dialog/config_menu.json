@@ -36,7 +36,7 @@
       "action": { "type": "show_dialog", "dialog": "mmt:leave_confirm" }
     },
     {
-      "label": { "text": "Show Global Sidebar (Solo)", "color": "light_purple" },
+      "label": { "text": "Show Global Display (Solo)", "color": "light_purple" },
       "width": 165,
       "tooltip": [
         { "text": "For solo fundraisers on a multiplayer server:", "color": "yellow" },
@@ -45,7 +45,7 @@
       "action": { "type": "run_command", "command": "trigger mmt_solo set 1" }
     },
     {
-      "label": { "text": "Hide Global Sidebar (Solo)", "color": "light_purple" },
+      "label": { "text": "Hide Global Display (Solo)", "color": "light_purple" },
       "width": 165,
       "tooltip": [
         { "text": "For solo fundraisers on a multiplayer server:", "color": "yellow" },

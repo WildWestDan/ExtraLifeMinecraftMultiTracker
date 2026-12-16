@@ -60,22 +60,21 @@ scoreboard players reset @a mmt_solo
 scoreboard players enable @a mmt_solo
 
 # Admin Menu & Actions (Admin tag only)
-execute as @a[tag=mmt_admin,scores={mmt_admin=1}] run dialog show @s mmt:group_menu
-execute as @a[tag=mmt_admin,scores={mmt_admin=2}] run function mmt:admin/import_group_book
-execute as @a[tag=mmt_admin,scores={mmt_admin=3}] run function mmt:admin/open_group_picker
-execute as @a[tag=mmt_admin,scores={mmt_admin=4}] run function mmt:admin/toggle_group_goal
-execute as @a[tag=mmt_admin,scores={mmt_admin=5}] run function mmt:init
-execute as @a[tag=mmt_admin,scores={mmt_admin=6}] run function mmt:admin/give_group_book
-execute as @a[tag=mmt_admin,scores={mmt_admin=8}] run function mmt:admin/randomize_colors
-execute as @a[tag=mmt_admin,scores={mmt_admin=9}] run function mmt:admin/confirm_lock_and_give_book
-execute as @a[tag=mmt_admin,scores={mmt_admin=10}] run function mmt:admin/keep_group_mode
-execute as @a[tag=mmt_admin,scores={mmt_admin=11}] run function mmt:admin/unlock_to_solo_mode
-execute as @a[tag=mmt_admin,scores={mmt_admin=12}] run function mmt:admin/setup_solo
-execute as @a[tag=mmt_admin,scores={mmt_admin=13}] run function mmt:admin/setup_group_individual
-execute as @a[tag=mmt_admin,scores={mmt_admin=14}] run function mmt:admin/setup_group_only
-execute as @a[tag=mmt_admin,scores={mmt_admin=101..116}] run function mmt:admin/free_slot
-execute as @a[tag=mmt_admin,scores={mmt_admin=199}] run function mmt:admin/clear_all_colors
-
-execute as @a[tag=mmt_admin,scores={mmt_admin=200..}] run function mmt:admin/select_group_milestone
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=1}] run dialog show @s mmt:group_menu
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=2}] run function mmt:admin/import_group_book
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=3}] run function mmt:admin/open_group_picker
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=4}] run function mmt:admin/toggle_group_goal
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=5}] run function mmt:init
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=6}] run function mmt:admin/give_group_book
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=8}] run function mmt:admin/randomize_colors
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=9}] run function mmt:admin/confirm_lock_and_give_book
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=10}] run function mmt:admin/keep_group_mode
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=11}] run function mmt:admin/unlock_to_solo_mode
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=12}] run function mmt:admin/setup_solo
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=13}] run function mmt:admin/setup_group_individual
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=14}] run function mmt:admin/setup_group_only
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=101..116}] run function mmt:admin/free_slot
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=199}] run function mmt:admin/clear_all_colors
+execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=200..}] run function mmt:admin/select_group_milestone
 scoreboard players reset @a mmt_admin
-scoreboard players enable @a[tag=mmt_admin] mmt_admin
+scoreboard players enable @a[tag=mmt_grant_group_config] mmt_admin
