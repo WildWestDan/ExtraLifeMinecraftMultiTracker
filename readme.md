@@ -16,18 +16,18 @@ A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your 
   * **Optional:** Two add-on datapacks listed below either add a button to Minecraft's main menu (pause menu) or lets you assign a keyboard shortcut to open the menu dialogs as well. *(Or install both!)*
 * **Fully Removable: ** I tried as hard as I could to provide an easy push-button "Remove Datapack" function to clean ALL the information off your world if you decide it's not for you, or you just want to start over fresh. (OP Required on servers)
 
-- [Installation](installation)
-- [Add-On Datapacks](add-on-datapacks)
-- [Initial Configuration](initial-configuration)
-- [User Guide](user-guide)
-  - [Choose Your Color](choose-your-color)
-  - [Creating Goals & Milestones](creating-your-goals-and-milestones)
-  - [Editing Your Goals & Milestones](editing-your-goals--milestones)
-  - [Choosing Your Milestones](choosing-your-milestones)
-- [Adding & Subtracting Donations](adding-and-subtracting-donations)
-- [Switching Displays](switching-displays)
-- [Group Config](group-config)
-- [AI Disclosure](contains-ai-generated-code)
+- [Installation](#installation)
+- [Add-On Datapacks](#add-on-datapacks)
+- [Initial Configuration](#initial-configuration)
+- [User Guide](#user-guide)
+  - [Choose Your Color](#choose-your-color)
+  - [Creating Goals & Milestones](#creating-your-goals-and-milestones)
+  - [Editing Your Goals & Milestones](#editing-your-goals--milestones)
+  - [Choosing Your Milestones](#choosing-your-milestones)
+- [Adding & Subtracting Donations](#adding-and-subtracting-donations)
+- [Switching Displays](#switching-displays)
+- [Group Config](#group-config)
+- [AI Disclosure](#contains-ai-generated-code)
 
 ## Installation
 1. Download the latest `.zip` from the **Releases** tab.
@@ -39,7 +39,7 @@ A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your 
 
 ![Minecraft warning message when loading a singleplayer world that uses the dialog feature](https://github.com/user-attachments/assets/3cae02b7-36bb-4376-847f-634d73d4606a)
 
-## Add-On Datapacks:
+## Add-On Datapacks
 Installed separately.
 #### [Pause Button Add-On](https://github.com/WildWestDan/ExtraLifeMMT_PauseAddOn)
 - Adds a pause button to the Minecraft Main (Pause) Menu to open this datapack's menus easier.
