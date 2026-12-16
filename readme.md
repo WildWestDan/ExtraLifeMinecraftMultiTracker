@@ -2,7 +2,7 @@
 
 # Extra Life Minecraft Multiplayer Tracker
 
-A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your Extra Life campaign total and milestones into your Minecraft worlds scoreboard system! There are no OP permissions required after setup, works automatically in group or solo mode and handles dollars and cents. The only command you need is `trigger ExtraLifeMMT` and everything else is easily done through a series of on-screen menu dialogs.
+A Java Minecraft datapack (26.x/1.21.11+) designed to get your Extra Life campaign total and milestones into your Minecraft worlds scoreboard system for up to 16 simultaneous fudraisers! There are no OP permissions required after setup, works automatically in group or solo mode and handles dollars and cents. The only command you need is `trigger ExtraLifeMMT` and everything else is easily done through a series of on-screen menu dialogs.
 
 ## Features
 * **Group Display:** a server-wide Group Display that calculates all individual totals into a server-wide total. You can also create server-wide milestones for fun challenges or events when the group total grows!
