@@ -23,6 +23,7 @@ jobs:
           mkdir -p dist
           zip -r "dist/ELMMT-${{ steps.version.outputs.ver }}.zip" \
             pack.mcmeta \
+            pack.png \
             data/ \
             readme.md \
             -x "*.git*" "*.DS_Store"
