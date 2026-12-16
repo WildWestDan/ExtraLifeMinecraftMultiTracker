@@ -17,17 +17,17 @@ A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your 
 * **Fully Removable: ** I tried as hard as I could to provide an easy push-button "Remove Datapack" function to clean ALL the information off your world if you decide it's not for you, or you just want to start over fresh. (OP Required on servers)
 
 - [Installation](installation)
-- [Add-On Datapacks](add-on-datapacks-for-this-tracker)
-- [Initial Configuration](initial-configuration-initialization)
-- [User Guide](user-guide-configuration-and-in-game-usage)
-  - [Choose Your Color](choose-your-color-team)
+- [Add-On Datapacks](add-on-datapacks)
+- [Initial Configuration](initial-configuration)
+- [User Guide](user-guide)
+  - [Choose Your Color](choose-your-color)
   - [Creating Goals & Milestones](creating-your-goals-and-milestones)
-  - [Editing Your Goals & Milestones](editing-your-goals-&-milestones)
+  - [Editing Your Goals & Milestones](editing-your-goals--milestones)
   - [Choosing Your Milestones](choosing-your-milestones)
 - [Adding & Subtracting Donations](adding-and-removing-donations)
 - [Switching Displays](switching-displays)
 - [Group Config](group-config)
-- [AI Disclosure](*contains-ai-generated-code)
+- [AI Disclosure](contains-ai-generated-code)
 
 ## Installation
 1. Download the latest `.zip` from the **Releases** tab.
@@ -39,7 +39,7 @@ A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your 
 
 ![Minecraft warning message when loading a singleplayer world that uses the dialog feature](https://github.com/user-attachments/assets/3cae02b7-36bb-4376-847f-634d73d4606a)
 
-## Add-On Datapacks for this tracker:
+## Add-On Datapacks:
 Installed separately.
 #### [Pause Button Add-On](https://github.com/WildWestDan/ExtraLifeMMT_PauseAddOn)
 - Adds a pause button to the Minecraft Main (Pause) Menu to open this datapack's menus easier.
@@ -48,7 +48,7 @@ Installed separately.
 - Let you use your quick actions button in Minecraft to open this datapack's menus easier.
 
 
-## Initial Configuration (Initialization)
+## Initial Configuration
 
 When you first initialize the datapack, it will start a series of menu dialogs and clickable-chat messages that should walk you through most of setting up. But if you get stuck, it's spelled out in my usual overly-wordy descriptions below.
 
@@ -68,8 +68,8 @@ When you first initialize the datapack, it will start a series of menu dialogs a
     - Are you a server full of Extra Lifers and you have a group goal but *ALSO* want to have your own campaign information right in front of you? Choose "Group & Individual Displays" to be able to switch back and forth between looking at your own campaign information, the group information, or nothing at all. All without affecting what the other fundraisers are showing!
 ![Initial setup menu with three buttons to let players choose what mode they want to use the datapack in](https://github.com/user-attachments/assets/61ae9c1f-9005-45b0-845d-a82359bf0c8e)
 
-## User Guide (Configuration and In-Game Usage)
-### - Choose Your Color (team)
+## User Guide
+### - Choose Your Color
 - From the main menu (`/trigger ExtraLifeMMT`) or one of the add-on methods listed below) select "Personal Config."
 ![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/88d0bfcb-1cb3-4563-92a8-76257db7917e)
 - Select "Choose Fundraiser Color."
@@ -132,7 +132,7 @@ This process is the same for individual fundraisers goals & milestones and the s
   - **NOTE:** *It should automatically change the text at the bottom of your display from "Goal" to "Stretch" when you activate the milestone that would have the stretch goal next. If not, there's are menu buttons to swap them back and forth.*
 ![The Milestone switching chat message with multiple dollar amounts that you can click on](https://github.com/user-attachments/assets/ff08e460-9311-4f33-9f52-183c6f14b449)
 
-### Adding (and Removing) Donations
+### Adding and Subtracting Donations
 It sorta feels like this should have been first, right? But we got here in the end. Honestly, if you're still reading this, you're a champ!
 - Open the Main Menu (`/trigger ExtraLifeMMT`) or one of the [Add-On](add-on-datapacks-for-this-tracker) datapacks listed above) and click the "Add / Remove Donation" button on the top. If you made it to here and this is the step you got stuck on, I'm almost impressed.
 - There are two text fields here. The top field is for dollars, and the bottom field is for cents.
@@ -172,7 +172,7 @@ The person who ran the initialization function is automatically given permission
 - To give access to others (or yourself if you didn't initialize) to the Group Config menu, type `tag <player> add mmt_grant_group_config` in chat. That will give them permanent access to the Group Config Menu.
 - To remove it type `tag <player> remove mmt_grant_group_config`
 
-#### *Contains AI-generated code
+#### Contains AI-generated code
 <details>
 <summary>About half of this is vibe-coded, even though I wanted to do more myself.</summary>
 
