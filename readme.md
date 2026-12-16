@@ -24,7 +24,7 @@ A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your 
   - [Creating Goals & Milestones](creating-your-goals-and-milestones)
   - [Editing Your Goals & Milestones](editing-your-goals--milestones)
   - [Choosing Your Milestones](choosing-your-milestones)
-- [Adding & Subtracting Donations](adding-and-removing-donations)
+- [Adding & Subtracting Donations](adding-and-subtracting-donations)
 - [Switching Displays](switching-displays)
 - [Group Config](group-config)
 - [AI Disclosure](contains-ai-generated-code)
