@@ -69,7 +69,7 @@ When you first initialize the datapack, it will start a series of menu dialogs a
 ![Initial setup menu with three buttons to let players choose what mode they want to use the datapack in](https://github.com/user-attachments/assets/61ae9c1f-9005-45b0-845d-a82359bf0c8e)
 
 ## User Guide
-### - Choose Your Color
+### Choose Your Color
 - From the main menu (`/trigger ExtraLifeMMT`) or one of the add-on methods listed below) select "Personal Config."
 ![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/88d0bfcb-1cb3-4563-92a8-76257db7917e)
 - Select "Choose Fundraiser Color."
@@ -80,7 +80,7 @@ When you first initialize the datapack, it will start a series of menu dialogs a
   - **NOTE:** *Removing your color will delete all your campaign data, so try a few colors before getting too far down the next steps!*
 ![The Choose Your Team Color menu with one button for all 16 Minecraft color options.](https://github.com/user-attachments/assets/1232403f-48fe-4c8e-9e0f-466fa5da1e21)
 
-### - Creating Your Goals and Milestones
+### Creating Your Goals and Milestones
 DO NOT SIGN THE BOOK
 
 *This next part is going to move into a written book. I cannot emphasize enough how much you DO NOT want to sign this book. If you sign the book, any typing and editing you put into that book was wasted and you'll have to do it again. I'm gonna say that again later.*
