@@ -180,5 +180,6 @@ The person who ran the initialization function is automatically given permission
 * I'm also bad at loops. I've tried for 30 years to wrap my head around them, and I just can't. So iterating through the 16 teams/colors broke my brain.
 * But I will argue that the logic itself is mine. I can read and edit the whole datapack, I just couldn't come up with the systems themselves.
 * This is based on an earlier datapack that I had made just for the server I play on which was WAY simpler and made completely by me.
+* I DID write this entire readme by hand though. You can tell because it's SUPER long and I talk a lot...
 * For what it's worth, it does feel a little icky, but use the tools available to you I guess? It's for a good cause at least.
 </details>
