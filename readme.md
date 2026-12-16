@@ -2,7 +2,7 @@
 
 # Extra Life Minecraft Multiplayer Tracker
 
-A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your Extra Life campaign total and milestones into your Minecraft worlds scoreboard system! There are no OP permissions required after setup, works automatically in group or solo mode and handles dollars and cents. The only command you need is `/trigger ExtraLifeMMT` and everything else is easily done through a series of on-screen menu dialogs.
+A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your Extra Life campaign total and milestones into your Minecraft worlds scoreboard system! There are no OP permissions required after setup, works automatically in group or solo mode and handles dollars and cents. The only command you need is `trigger ExtraLifeMMT` and everything else is easily done through a series of on-screen menu dialogs.
 
 ## Features
 * **Group Display:** a server-wide Group Display that calculates all individual totals into a server-wide total. You can also create server-wide milestones for fun challenges or events when the group total grows!
@@ -12,7 +12,7 @@ A Java Minecraft datapack (26.x/1.21.11+) designed for 1-16 players to get your 
 * **Simple Controls:** On screen buttons and clickable chat messages to log donations, update milestones, change displays and more.
 * **Manual Control:** This datapack does NOT work in conjunction with DonorDrive or Tiltify. You will need to update your totals and milestones yourself. Plenty of room to edit if you make mistakes though!
 * **Guided Setup:** Lots of in-game prompts to help you set up your own campaign and/or a group campaign (hopefully) without having to check back here too often!
-* **Easy Trigger:** Easily open the menu to perform all functions by typing `/trigger ExtraLifeMMT` in chat (OP not required) which will open the menu dialog and from there you can control the entire datapack.
+* **Easy Trigger:** Easily open the menu to perform all functions by typing `trigger ExtraLifeMMT` in chat (OP not required) which will open the menu dialog and from there you can control the entire datapack.
   * **Optional:** Two add-on datapacks listed below either add a button to Minecraft's main menu (pause menu) or lets you assign a keyboard shortcut to open the menu dialogs as well. *(Or install both!)*
 * **Fully Removable: ** I tried as hard as I could to provide an easy push-button "Remove Datapack" function to clean ALL the information off your world if you decide it's not for you, or you just want to start over fresh. (OP Required on servers)
 
@@ -70,7 +70,7 @@ When you first initialize the datapack, it will start a series of menu dialogs a
 
 ## User Guide
 ### Choose Your Color
-- From the main menu (`/trigger ExtraLifeMMT`) or one of the add-on methods listed below) select "Personal Config."
+- From the main menu (`trigger ExtraLifeMMT`) or one of the add-on methods listed below) select "Personal Config."
 ![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/88d0bfcb-1cb3-4563-92a8-76257db7917e)
 - Select "Choose Fundraiser Color."
 ![The Personal Config menu that lets you choose/remove a fundraiser color or create/edit milestones and more.](https://github.com/user-attachments/assets/7481862e-382c-4424-8105-60b90f284736)
@@ -126,7 +126,7 @@ This process is the same for individual fundraisers goals & milestones and the s
 
 ### Choosing your Milestones
 *This is something that won't be important right away, but I'm putting it here just to keep it all together.*
-- Click the "Select Visible Milestone" button on the main menu (`/trigger ExtraLifeMMT`) or group menu (`Main Menu > Group Config (OP)`) and a chat message will appear.
+- Click the "Select Visible Milestone" button on the main menu (`trigger ExtraLifeMMT`) or group menu (`Main Menu > Group Config (OP)`) and a chat message will appear.
 - All of the dollar amounts for the milestones you put in your book will appear here.
   - Select the dollar amount that is next highest above your current total collected for the year. That will put that milestone and the next two (or less) milestones on your display.
   - **NOTE:** *It should automatically change the text at the bottom of your display from "Goal" to "Stretch" when you activate the milestone that would have the stretch goal next. If not, there's are menu buttons to swap them back and forth.*
@@ -134,7 +134,7 @@ This process is the same for individual fundraisers goals & milestones and the s
 
 ### Adding and Subtracting Donations
 It sorta feels like this should have been first, right? But we got here in the end. Honestly, if you're still reading this, you're a champ!
-- Open the Main Menu (`/trigger ExtraLifeMMT`) or one of the [Add-On](add-on-datapacks-for-this-tracker) datapacks listed above) and click the "Add / Remove Donation" button on the top. If you made it to here and this is the step you got stuck on, I'm almost impressed.
+- Open the Main Menu (`trigger ExtraLifeMMT`) or one of the [Add-On](add-on-datapacks-for-this-tracker) datapacks listed above) and click the "Add / Remove Donation" button on the top. If you made it to here and this is the step you got stuck on, I'm almost impressed.
 - There are two text fields here. The top field is for dollars, and the bottom field is for cents.
   - BOTH OF THESE FIELDS CAN ONLY ACCEPT NUMBERS
     - *Ok, technically they can accept anything, but anything that's not a number will break everything.*
@@ -163,7 +163,7 @@ There are three display modes:
 - **No Display (Hide)**
   - This will hide your display. I'm not sure what else to say about it.
 
-To switch your Display, click one of the buttons in the Main Menu (`/trigger ExtraLifeMMT`).
+To switch your Display, click one of the buttons in the Main Menu (`trigger ExtraLifeMMT`).
 - **NOTE:** *Swapping Displays only affects YOUR view and not the view of everyone else on the server EXCEPT in Group Total Only Mode.*
 ![The Main Menu with the ](https://github.com/user-attachments/assets/e8b5e933-51e4-4f02-a9b5-19829ee9a50e)
 

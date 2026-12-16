@@ -93,7 +93,7 @@ scoreboard objectives setdisplay sidebar.team.white mmt_p13
 scoreboard objectives setdisplay sidebar.team.gray mmt_p14
 scoreboard objectives setdisplay sidebar.team.dark_gray mmt_p15
 scoreboard objectives setdisplay sidebar.team.black mmt_p16
-scoreboard objectives add mmt_blank dummy
+scoreboard objectives add mmt_blank dummy " "
 
 # Storage Registry for Looping All 16 Boards
 data modify storage mmt:boards all set value [ \

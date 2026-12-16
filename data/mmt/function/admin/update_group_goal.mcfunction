@@ -3,7 +3,7 @@ execute if score #is_group_mode mmt_const matches 0 if data storage mmt:global d
 execute if score #is_group_mode mmt_const matches 0 if data storage mmt:global data{goal_mode:"stretch"} run data modify storage mmt:temp ggoal.label set value " - Stretch Goal"
 
 execute if score #is_group_mode mmt_const matches 1 if data storage mmt:global data{goal_mode:"campaign"} run data modify storage mmt:temp ggoal.label set value " - Group Goal"
-execute if score #is_group_mode mmt_const matches 1 if data storage mmt:global data{goal_mode:"stretch"} run data modify storage mmt:temp ggoal.label set value " - Group Stretch"
+execute if score #is_group_mode mmt_const matches 1 if data storage mmt:global data{goal_mode:"stretch"} run data modify storage mmt:temp ggoal.label set value " - Stretch Goal"
 
 # Copy the goal value
 execute if data storage mmt:global data{goal_mode:"campaign"} run data modify storage mmt:temp ggoal.val set from storage mmt:global data.campaign_goal

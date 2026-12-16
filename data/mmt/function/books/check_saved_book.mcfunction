@@ -19,4 +19,4 @@ execute if score #exp_i mmt_const < #saved_len mmt_const run function mmt:books/
 # Spawn the pre-filled book via macro
 function mmt:books/give_prefilled_book with storage mmt:temp export
 
-tellraw @s [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"Here's your saved Milestone Book! Edit any page, hold it in your main hand, and click ","color":"white"},{"text":"[Save Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger mmt_admin set 2"}},{"text":" to update your Goals and Milestones.","color":"white"}]
+tellraw @s [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"Here's your saved Milestone Book! Edit any page, hold it in your main hand, and click ","color":"white"},{"text":"[Save Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger mmt_admin set 2"}},{"text":" to update your Goals and Milestones.","color":"white"}]

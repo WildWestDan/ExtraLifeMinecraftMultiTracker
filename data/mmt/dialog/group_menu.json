@@ -7,7 +7,7 @@
       "label": { "text": "Select Visible Milestone", "color": "gold", "bold": true },
       "width": 175,
       "tooltip": [
-        { "text": "Choose which milestone appears at the top of the Group Sidebar.", "color": "white" }
+        { "text": "Choose which milestone appears at the top of the Group Display.", "color": "white" }
       ],
       "action": { "type": "run_command", "command": "trigger mmt_admin set 3" }
     },
@@ -15,7 +15,7 @@
       "label": { "text": "Swap Goal / Stretch", "color": "yellow" },
       "width": 175,
       "tooltip": [
-        { "text": "Manually switches the bottom line between Group Goal and Group Stretch.", "color": "white" }
+        { "text": "Manually switches the bottom line between Group Goal and Group Stretch Goal.", "color": "white" }
       ],
       "action": { "type": "run_command", "command": "trigger mmt_admin set 4" }
     },

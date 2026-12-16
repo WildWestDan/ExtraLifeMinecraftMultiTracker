@@ -15,7 +15,7 @@
       "label": { "text": "Save / Update Personal Book", "color": "#B59CFF" },
       "width": 165,
       "tooltip": [
-        { "text": "Hold your edited Milestone Book in your main hand and click to save it to your sidebar.", "color": "white" }
+        { "text": "Hold your edited Milestone Book in your main hand and click to save it to your Display.", "color": "white" }
       ],
       "action": { "type": "run_command", "command": "trigger mmt_book set 2" }
     },
@@ -40,7 +40,7 @@
       "width": 165,
       "tooltip": [
         { "text": "For solo fundraisers on a multiplayer server:", "color": "yellow" },
-        { "text": "\nShows the tracker sidebar to everyone else on the server who hasn't claimed a color. (Default)", "color": "white" }
+        { "text": "\nShows the tracker Display to everyone else on the server who hasn't claimed a color. (Default)", "color": "white" }
       ],
       "action": { "type": "run_command", "command": "trigger mmt_solo set 1" }
     },
@@ -49,7 +49,7 @@
       "width": 165,
       "tooltip": [
         { "text": "For solo fundraisers on a multiplayer server:", "color": "yellow" },
-        { "text": "\nHides the sidebar from everyone else on the server while keeping yours visible.", "color": "white" }
+        { "text": "\nHides the Display from everyone else on the server while keeping yours visible.", "color": "white" }
       ],
       "action": { "type": "run_command", "command": "trigger mmt_solo set 2" }
     }

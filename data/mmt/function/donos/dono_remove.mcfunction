@@ -3,7 +3,7 @@ scoreboard players set #can_dono mmt_const 0
 execute if entity @s[tag=mmt_active] run scoreboard players set #can_dono mmt_const 1
 execute if score #group_locked mmt_const matches 1 if entity @s[tag=mmt_grant_group_config] run scoreboard players set #can_dono mmt_const 1
 
-execute if score #can_dono mmt_const matches 0 run tellraw @s [{"text":"Extra Life Tracker: ","color":"red"},{"text":"Claim a color first using ","color":"white"},{"text":"[/trigger ExtraLifeMMT]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger ExtraLifeMMT"}},{"text":".","color":"white"}]
+execute if score #can_dono mmt_const matches 0 run tellraw @s [{"text":"Extra Life Tracker: ","color":"red"},{"text":"Claim a color first using ","color":"white"},{"text":"[trigger ExtraLifeMMT]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger ExtraLifeMMT"}},{"text":".","color":"white"}]
 execute if score #can_dono mmt_const matches 0 run scoreboard players reset @s mmt_dono_remove
 execute if score #can_dono mmt_const matches 0 run return 0
 

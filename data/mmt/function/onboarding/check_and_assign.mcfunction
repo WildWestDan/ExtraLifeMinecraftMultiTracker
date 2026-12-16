@@ -1,5 +1,5 @@
 # Check if #slot_$(id) is already taken (matches 1)
-$execute if score #slot_$(id) mmt_slots matches 1 run tellraw @s [{"text":"<Extra Life MMT> ","color":"red"},{"text":"That color is already taken! ","color":"white"},{"text":"[Please Choose Another]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger mmt"}}]
+$execute if score #slot_$(id) mmt_slots matches 1 run tellraw @s [{"text":"<Extra Life MMT> ","color":"red"},{"text":"That color is already taken! ","color":"white"},{"text":"[Please Choose Another]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger mmt"}}]
 $execute if score #slot_$(id) mmt_slots matches 1 run return 0
 
 # Claim the slot

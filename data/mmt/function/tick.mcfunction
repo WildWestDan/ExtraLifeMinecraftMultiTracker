@@ -7,7 +7,7 @@ execute as @a[scores={ExtraLifeMMT=2..}] run dialog show @s mmt:onboarding
 scoreboard players reset @a ExtraLifeMMT
 scoreboard players enable @a ExtraLifeMMT
 
-# Quick Donation Trigger (/trigger donation)
+# Quick Donation Trigger (trigger donation)
 execute as @a[scores={mmt_donation=1..}] run dialog show @s mmt:donation
 scoreboard players reset @a mmt_donation
 scoreboard players enable @a mmt_donation
@@ -53,9 +53,11 @@ execute as @a[scores={mmt_leave=1..}] run function mmt:onboarding/leave_slot
 scoreboard players reset @a mmt_leave
 scoreboard players enable @a mmt_leave
 
-# Solo Settings (1 = Show Global Sidebar, 2 = Hide Global Sidebar)
+# Solo Settings (1 = Show Global Sidebar, 2 = Hide Global Sidebar, 3 = Keep Group Mode, 4 = Switch to Solo Mode)
 execute as @a[scores={mmt_solo=1}] run function mmt:boards/show_global_sidebar
 execute as @a[scores={mmt_solo=2}] run function mmt:boards/hide_global_sidebar
+execute as @a[scores={mmt_solo=3}] run function mmt:admin/keep_group_mode
+execute as @a[scores={mmt_solo=4}] run function mmt:admin/unlock_to_solo_mode
 scoreboard players reset @a mmt_solo
 scoreboard players enable @a mmt_solo
 

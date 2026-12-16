@@ -1,4 +1,4 @@
-execute unless entity @s[tag=mmt_active] run tellraw @s [{"text":"<Extra Life MMT> ","color":"red"},{"text":"Claim a fundraising color first using ","color":"white"},{"text":"[/trigger ExtraLifeMMT]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"/trigger ExtraLifeMMT"}},{"text":".","color":"white"}]
+execute unless entity @s[tag=mmt_active] run tellraw @s [{"text":"<Extra Life MMT> ","color":"red"},{"text":"Claim a fundraising color first using ","color":"white"},{"text":"[trigger ExtraLifeMMT]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger ExtraLifeMMT"}},{"text":".","color":"white"}]
 execute unless entity @s[tag=mmt_active] run return 0
 
 # Verify player is holding a Book & Quill in mainhand
@@ -36,6 +36,4 @@ scoreboard players set @s milestones 2
 function mmt:milestones/select_milestone
 scoreboard players reset @s milestones
 
-tellraw @s [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"Nice work! Your Milestones & goals magically went from your book to the scoreboard on your right! If you ever want to add, remove, or edit your milestones & goals, you can request a fresh copy of your edited book from the Personal Config menu. You don't need to keep the one in your hand anymore.","color":"white"}]
-execute if score #is_group_mode mmt_const matches 0 if entity @s[tag=mmt_active] run tellraw @s [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"If you're playing on a multiplayer server, but you're the only person fundraising, you can turn the scoreboard on globally for everyone else on the server from the Personal Config menu.","color":"white"}]
-execute if score #is_group_mode mmt_const matches 1 if entity @s[tag=mmt_active] run tellraw @s [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"Remember, if you're fundraising with other people on a server, each of you can swap your Display between your own Total & Milestones and the Group Total & Milestones from the main menu!","color":"white"}]
+tellraw @s [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"Nice work! Your Milestones & goals magically went from your book to the Display on your right (probably had something to do with redstone)! If you ever want to add, remove, or edit your milestones & goals, you can request a fresh copy of your edited book from the Personal Config menu. You don't need to keep the one in your hand anymore.","color":"white"}]
