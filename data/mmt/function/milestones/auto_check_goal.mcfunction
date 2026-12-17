@@ -14,5 +14,5 @@ function mmt:milestones/parse_dollar
 scoreboard players operation #cg_val mmt_const = #parsed_num mmt_const
 
 # If selected milestone >= campaign goal -> switch to stretch; otherwise -> campaign
-$execute if score #ms_val mmt_const >= #cg_val mmt_const run data modify storage mmt:players p$(id).goal_mode set value "stretch"
+$execute if score #ms_val mmt_const > #cg_val mmt_const run data modify storage mmt:players p$(id).goal_mode set value "stretch"
 $execute if score #ms_val mmt_const < #cg_val mmt_const run data modify storage mmt:players p$(id).goal_mode set value "campaign"

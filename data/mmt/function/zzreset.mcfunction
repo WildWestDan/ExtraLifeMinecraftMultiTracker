@@ -52,6 +52,7 @@ scoreboard objectives remove mmt_view
 scoreboard objectives remove mmt_goal_mode
 scoreboard objectives remove mmt_leave
 scoreboard objectives remove mmt_solo
+scoreboard objectives remove mmt_elhc
 
 # Remove tags & storage
 tag @a remove mmt_active

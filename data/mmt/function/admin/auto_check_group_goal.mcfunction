@@ -10,5 +10,5 @@ data modify storage mmt:temp num.raw set from storage mmt:global data.campaign_g
 function mmt:milestones/parse_dollar
 scoreboard players operation #cg_val mmt_const = #parsed_num mmt_const
 
-execute if score #ms_val mmt_const >= #cg_val mmt_const run data modify storage mmt:global data.goal_mode set value "stretch"
+execute if score #ms_val mmt_const > #cg_val mmt_const run data modify storage mmt:global data.goal_mode set value "stretch"
 execute if score #ms_val mmt_const < #cg_val mmt_const run data modify storage mmt:global data.goal_mode set value "campaign"

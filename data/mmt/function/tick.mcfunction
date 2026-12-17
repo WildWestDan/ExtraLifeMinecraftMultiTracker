@@ -2,7 +2,9 @@
 execute as @a[tag=!mmt_joined,tag=!mmt_setup_pending] if score #initialized mmt_const matches 1 run function mmt:onboarding/welcome_new
 
 # Menu Triggers (1 = Main Menu, 2+ = Onboarding / Choose Color)
-execute as @a[scores={ExtraLifeMMT=1}] run dialog show @s mmt:main_menu
+execute as @a[scores={ExtraLifeMMT=1}] unless score #elhc mmt_elhc matches 1 run dialog show @s mmt:main_menu
+execute as @a[scores={ExtraLifeMMT=1}] if score #elhc mmt_elhc matches 1 run dialog show @s mmt:main_menu_elhc
+
 execute as @a[scores={ExtraLifeMMT=2..}] run dialog show @s mmt:onboarding
 scoreboard players reset @a ExtraLifeMMT
 scoreboard players enable @a ExtraLifeMMT

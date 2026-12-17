@@ -40,6 +40,7 @@ scoreboard objectives add mmt_view trigger
 scoreboard objectives add mmt_goal_mode trigger
 scoreboard objectives add mmt_leave trigger
 scoreboard objectives add mmt_solo trigger
+scoreboard objectives add mmt_elhc trigger
 
 # ------------ 16 COLORED TEAMS ------------
 team add mmt_p1 "EL Aqua"
