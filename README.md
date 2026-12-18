@@ -41,10 +41,10 @@ A Java Minecraft datapack (26.x/1.21.11+) designed to get your Extra Life campai
 
 ## Add-On Datapacks
 Installed separately.
-#### [Pause Button Add-On](https://github.com/WildWestDan/ExtraLifeMMT_PauseAddOn)
+#### [Pause Button Add-On](https://modrinth.com/datapack/mmt_pauseaddon)
 - Adds a pause button to the Minecraft Main (Pause) Menu to open this datapack's menus easier.
 ![Minecraft's Game Menu with the Extra Life Minecraft Multi Tracker button added.](https://github.com/user-attachments/assets/c7225663-014e-455a-8a0d-734710ea14e9)
-#### [Quick Actions Add-On](https://github.com/WildWestDan/ELMMT_QuickActionAddOn)
+#### [Quick Actions Add-On](https://modrinth.com/datapack/mmt_quickaddon)
 - Let you use your quick actions button in Minecraft to open this datapack's menus easier.
 
 
