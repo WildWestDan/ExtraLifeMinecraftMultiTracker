@@ -68,7 +68,6 @@ execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=1}] run dialog show @
 execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=2}] run function mmt:admin/import_group_book
 execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=3}] run function mmt:admin/open_group_picker
 execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=4}] run function mmt:admin/toggle_group_goal
-execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=5}] run function mmt:init
 execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=6}] run function mmt:admin/give_group_book
 execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=8}] run function mmt:admin/randomize_colors
 execute as @a[tag=mmt_grant_group_config,scores={mmt_admin=9}] run function mmt:admin/confirm_lock_and_give_book
