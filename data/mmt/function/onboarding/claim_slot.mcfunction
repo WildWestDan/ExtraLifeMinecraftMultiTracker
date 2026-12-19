@@ -3,9 +3,6 @@ execute if entity @s[tag=mmt_active] run tellraw @s [{"text":"<Extra Life MMT> "
 execute if entity @s[tag=mmt_active] run tellraw @s [{"text":"<Extra Life MMT> ","color":"red"},{"text":"Note: If you have already set your milestones, ","color":"red"},{"bold":true,"click_event":{"action":"run_command","command":"trigger mmt_book"},"color":"gold","text":"[Click Here]"},{"text":" to get a copy of those so you don't have to type them all out again.","color":"red"}]
 execute if entity @s[tag=mmt_active] run return 0
 
-
-tellraw @p {"bold":true,"click_event":{"action":"run_command","command":"trigger mmt_book"},"color":"gold","text":"[Click Here]"}
-
 # Copy requested slot (1..16)
 scoreboard players operation #req_slot mmt_const = @s mmt_claim
 scoreboard players operation #slot_idx mmt_const = #req_slot mmt_const
