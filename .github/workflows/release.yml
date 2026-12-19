@@ -79,7 +79,7 @@ jobs:
           PROJECT_ID: QWSZydxF
         run: |
           jq -Rs '{body: .}' README.md | curl -fsS -X PATCH \
-            "https://modrinth.com" \
+            "https://api.modrinth.com/v2/project/$PROJECT_ID" \
             -H "Authorization: $MODRINTH_TOKEN" \
             -H "Content-Type: application/json" \
             -H "User-Agent: Monkey-Mines/ELMMT-ReleaseAction" \
