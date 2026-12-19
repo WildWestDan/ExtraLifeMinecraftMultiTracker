@@ -2,7 +2,7 @@
 
 # Extra Life Minecraft Multiplayer Tracker
 
-A Java Minecraft datapack (26.x/1.21.11+) designed to get your Extra Life campaign total and milestones into your Minecraft worlds scoreboard system for up to 16 simultaneous fudraisers! There are no OP permissions required after setup, works automatically in group or solo mode and handles dollars and cents. The only command you need is `trigger ExtraLifeMMT` and everything else is easily done through a series of on-screen menu dialogs.
+A Java Minecraft datapack (26.x/1.21.11+) designed to get your Extra Life campaign total and milestones into your Minecraft worlds scoreboard system for up to 16 simultaneous fundraisers! There are no OP permissions required after setup, works automatically in group or solo mode and handles dollars and cents. The only command you need is `trigger ExtraLifeMMT` and everything else is easily done through a series of on-screen menu dialogs.
 
 ## Features
 * **Group Display:** a server-wide Group Display that calculates all individual totals into a server-wide total. You can also create server-wide milestones for fun challenges or events when the group total grows!
@@ -14,7 +14,7 @@ A Java Minecraft datapack (26.x/1.21.11+) designed to get your Extra Life campai
 * **Guided Setup:** Lots of in-game prompts to help you set up your own campaign and/or a group campaign (hopefully) without having to check back here too often!
 * **Easy Trigger:** Easily open the menu to perform all functions by typing `trigger ExtraLifeMMT` in chat (OP not required) which will open the menu dialog and from there you can control the entire datapack.
   * **Optional:** Two add-on datapacks listed below either add a button to Minecraft's main menu (pause menu) or lets you assign a keyboard shortcut to open the menu dialogs as well. *(Or install both!)*
-* **Fully Removable: ** I tried as hard as I could to provide an easy push-button "Remove Datapack" function to clean ALL the information off your world if you decide it's not for you, or you just want to start over fresh. (OP Required on servers)
+* **Fully Removable:** I tried as hard as I could to provide an easy push-button "Remove Datapack" function to clean ALL the information off your world if you decide it's not for you, or you just want to start over fresh. (OP Required on servers)
 
 - [Installation](#installation)
 - [Add-On Datapacks](#add-on-datapacks)
@@ -129,7 +129,7 @@ This process is the same for individual fundraisers goals & milestones and the s
 - Click the "Select Visible Milestone" button on the main menu (`trigger ExtraLifeMMT`) or group menu (`Main Menu > Group Config (OP)`) and a chat message will appear.
 - All of the dollar amounts for the milestones you put in your book will appear here.
   - Select the dollar amount that is next highest above your current total collected for the year. That will put that milestone and the next two (or less) milestones on your display.
-  - **NOTE:** *It should automatically change the text at the bottom of your display from "Goal" to "Stretch" when you activate the milestone that would have the stretch goal next. If not, there's are menu buttons to swap them back and forth.*
+  - **NOTE:** *It should automatically change the text at the bottom of your display from "Goal" to "Stretch" when you activate the milestone that would have the stretch goal next. If not, there are menu buttons to swap them back and forth.*
 ![The Milestone switching chat message with multiple dollar amounts that you can click on](https://github.com/user-attachments/assets/ff08e460-9311-4f33-9f52-183c6f14b449)
 
 ### Adding and Subtracting Donations
