@@ -1,2 +1,7 @@
-$execute if score #is_group_mode mmt_const matches 0 run scoreboard players display name .PersonalTotal mmt_p$(id) [{"text":"$$(dol).$(pad)$(cnt)","color":"green","bold":true},{"text":" - Current Total","color":"aqua"}]
-$execute if score #is_group_mode mmt_const matches 1 run scoreboard players display name .PersonalTotal mmt_p$(id) [{"text":"$$(dol).$(pad)$(cnt)","color":"green","bold":true},{"text":" - Personal Total","color":"aqua"}]
+$execute if data storage mmt:players p$(id){elhc_enabled:1} run scoreboard players display name .PersonalTotal mmt_p$(id) [{"text":"$$(dol).$(pad)$(cnt)","color":"green","bold":true},{"text":" - Campaign Total","color":"aqua"}]
+$execute if data storage mmt:players p$(id){elhc_enabled:1} run scoreboard players set .ElhcTotal mmt_p$(id) 94
+$execute if data storage mmt:players p$(id){elhc_enabled:1} run scoreboard players display numberformat .ElhcTotal mmt_p$(id) blank
+$execute if data storage mmt:players p$(id){elhc_enabled:1} run scoreboard players display name .ElhcTotal mmt_p$(id) [{"text":"$$(elhc_dol).$(elhc_pad)$(elhc_cnt)","color":"green","bold":true},{"text":" - My ELHC Total","color":"aqua"}]
+$execute unless data storage mmt:players p$(id){elhc_enabled:1} if score #is_group_mode mmt_const matches 0 run scoreboard players display name .PersonalTotal mmt_p$(id) [{"text":"$$(dol).$(pad)$(cnt)","color":"green","bold":true},{"text":" - Current Total","color":"aqua"}]
+$execute unless data storage mmt:players p$(id){elhc_enabled:1} if score #is_group_mode mmt_const matches 1 run scoreboard players display name .PersonalTotal mmt_p$(id) [{"text":"$$(dol).$(pad)$(cnt)","color":"green","bold":true},{"text":" - Personal Total","color":"aqua"}]
+$execute unless data storage mmt:players p$(id){elhc_enabled:1} run scoreboard players reset .ElhcTotal mmt_p$(id)

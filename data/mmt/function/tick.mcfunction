@@ -43,6 +43,21 @@ execute as @a[scores={mmt_goal_mode=1..}] run function mmt:milestones/toggle_goa
 scoreboard players reset @a mmt_goal_mode
 scoreboard players enable @a mmt_goal_mode
 
+# Extra Life Hardcore personal sidebar (1 = Enable, 2 = Disable)
+execute as @a[scores={mmt_elhc=1}] run function mmt:elhc/enable_sidebar
+execute as @a[scores={mmt_elhc=2}] run function mmt:elhc/disable_sidebar
+scoreboard players reset @a mmt_elhc
+scoreboard players enable @a mmt_elhc
+
+# Extra Life Hardcore offline campaign totals
+execute as @a[scores={mmt_elhc_offline_add=1..}] run function mmt:elhc/offline_add
+scoreboard players reset @a mmt_elhc_offline_add
+scoreboard players enable @a mmt_elhc_offline_add
+
+execute as @a[scores={mmt_elhc_offline_remove=1..}] run function mmt:elhc/offline_remove
+scoreboard players reset @a mmt_elhc_offline_remove
+scoreboard players enable @a mmt_elhc_offline_remove
+
 # Display View Triggers (1 = Personal Display, 2 = Global Display, 3 = Hide Your Display)
 execute as @a[scores={mmt_view=1}] run function mmt:boards/view_personal
 execute as @a[scores={mmt_view=2}] run function mmt:boards/view_global

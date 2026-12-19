@@ -1,0 +1,69 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "ELHC Donations", "color": "aqua" },
+  "columns": 2,
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "key": "campaign_dollars",
+      "label": { "text": "Campaign Dollars", "color": "aqua" },
+      "initial": "0",
+      "max_length": 6
+    },
+    {
+      "type": "minecraft:text",
+      "key": "campaign_cents",
+      "label": { "text": "Campaign Cents (00-99)", "color": "aqua" },
+      "initial": "00",
+      "max_length": 2
+    },
+    {
+      "type": "minecraft:text",
+      "key": "offline_dollars",
+      "label": { "text": "Offline Dollars", "color": "gold" },
+      "initial": "0",
+      "max_length": 6
+    },
+    {
+      "type": "minecraft:text",
+      "key": "offline_cents",
+      "label": { "text": "Offline Cents (00-99)", "color": "gold" },
+      "initial": "00",
+      "max_length": 2
+    }
+  ],
+  "actions": [
+    {
+      "label": { "text": "Add Campaign Amount", "color": "green" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mmt_dono_add set $(campaign_dollars)$(campaign_cents)"
+      }
+    },
+    {
+      "label": { "text": "Subtract Campaign Amount", "color": "red" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mmt_dono_remove set $(campaign_dollars)$(campaign_cents)"
+      }
+    },
+    {
+      "label": { "text": "Add Offline Amount", "color": "green" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mmt_elhc_offline_add set $(offline_dollars)$(offline_cents)"
+      }
+    },
+    {
+      "label": { "text": "Subtract Offline Amount", "color": "red" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mmt_elhc_offline_remove set $(offline_dollars)$(offline_cents)"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": { "text": "← ELHC Menu", "color": "light_purple" },
+    "action": { "type": "show_dialog", "dialog": "mmt:main_menu_elhc" }
+  }
+}

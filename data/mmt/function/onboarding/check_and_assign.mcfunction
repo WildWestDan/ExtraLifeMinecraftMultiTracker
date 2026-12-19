@@ -11,7 +11,7 @@ tag @s remove mmt_global_view
 # Join team and initialize personal storage entry
 $team join mmt_p$(id) @s
 $scoreboard objectives setdisplay sidebar.team.$(color) mmt_p$(id)
-$data modify storage mmt:players p$(id) set value {cents: 0, goal_mode: "campaign", campaign_goal: "Not Set", stretch_goal: "Not Set", milestones: []}
+$data modify storage mmt:players p$(id) set value {cents: 0, offline_cents: 0, elhc_enabled: 0, goal_mode: "campaign", campaign_goal: "Not Set", stretch_goal: "Not Set", milestones: []}
 
 # Check for Solo Player before display update
 function mmt:boards/sync_solo_mode

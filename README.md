@@ -11,6 +11,7 @@ A Java Minecraft datapack (26.x/1.21.11+) designed to get your Extra Life campai
 * **Stretch Goal Support:** Full support for stretch goals on top of your regular campaign goal, so people can see what's coming up even if you hit your goal before the year is out!
 * **Simple Controls:** On screen buttons and clickable chat messages to log donations, update milestones, change displays and more.
 * **Manual Control:** This datapack does NOT work in conjunction with DonorDrive or Tiltify. You will need to update your totals and milestones yourself. Plenty of room to edit if you make mistakes though!
+* **Extra Life Hardcore Mode:** A separate ELHC menu can be enabled by server configuration. Individual players can also enable "ELHC Totals" to rename their personal total to "Campaign Total" and add a "My ELHC Total" line that combines on-server and offline campaign donations.
 * **Guided Setup:** Lots of in-game prompts to help you set up your own campaign and/or a group campaign (hopefully) without having to check back here too often!
 * **Easy Trigger:** Easily open the menu to perform all functions by typing `trigger ExtraLifeMMT` in chat (OP not required) which will open the menu dialog and from there you can control the entire datapack.
   * **Optional:** Two add-on datapacks listed below either add a button to Minecraft's main menu (pause menu) or lets you assign a keyboard shortcut to open the menu dialogs as well. *(Or install both!)*
