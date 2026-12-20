@@ -32,6 +32,11 @@
         "type": "dynamic/run_command",
         "template": "trigger mmt_dono_remove set $(dollars)$(cents)"
       }
+    },
+    {
+      "label": { "text": "Undo Last", "color": "yellow" },
+      "tooltip": { "text": "Reverses your last Add or Subtract (once).", "color": "white" },
+      "action": { "type": "run_command", "command": "trigger mmt_dono_undo" }
     }
   ],
   "exit_action": {

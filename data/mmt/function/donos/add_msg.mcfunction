@@ -1,0 +1,1 @@
+$tellraw @s [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"You added ","color":"white"},{"text":"$$(dol).$(pad)$(cnt)","color":"green"},{"text":" to your total. ","color":"white"},{"text":"[Undo]","color":"yellow","click_event":{"action":"run_command","command":"trigger mmt_dono_undo"}}]

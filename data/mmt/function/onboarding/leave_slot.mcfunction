@@ -10,5 +10,6 @@ team leave @s
 tag @s remove mmt_active
 tag @s remove mmt_global_view
 scoreboard players reset @s mmt_player
+scoreboard players reset @s mmt_last_amt
 
 tellraw @s [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"You left your fundraiser color. That color is now open for others.","color":"white"}]

@@ -26,7 +26,8 @@ execute store result storage mmt:temp dono.cnt int 1 run scoreboard players get 
 data modify storage mmt:temp dono.pad set value ""
 execute if score #d_cnt mmt_const matches 0..9 run data modify storage mmt:temp dono.pad set value "0"
 
-execute as @s run function mmt:donos/announce_dono with storage mmt:temp dono
+execute unless score #is_undo mmt_const matches 1 as @s run function mmt:donos/announce_dono with storage mmt:temp dono
+execute unless score #is_undo mmt_const matches 1 run function mmt:donos/add_msg with storage mmt:temp dono
 
 # Auto-switch Campaign -> Stretch if donations reached Campaign Goal
 execute if entity @s[tag=mmt_active] run function mmt:boards/check_personal_dono_goal with storage mmt:temp dono
@@ -35,5 +36,7 @@ function mmt:admin/check_group_dono_goal
 # Update Personal & Group Displays
 execute if entity @s[tag=mmt_active] run function mmt:donos/update_personal_display
 function mmt:donos/update_group_display
+
+scoreboard players operation @s mmt_last_amt = @s mmt_dono_add
 
 scoreboard players reset @s mmt_dono_add

@@ -21,6 +21,10 @@ scoreboard players enable @a mmt_dono_add
 execute as @a[scores={mmt_dono_remove=1..}] run function mmt:donos/dono_remove
 scoreboard players enable @a mmt_dono_remove
 
+execute as @a[scores={mmt_dono_undo=1..}] run function mmt:donos/dono_undo
+scoreboard players reset @a mmt_dono_undo
+scoreboard players enable @a mmt_dono_undo
+
 # Onboarding: Claim Slot (1..16)
 execute as @a[scores={mmt_claim=1..16}] run function mmt:onboarding/claim_slot
 scoreboard players reset @a mmt_claim

@@ -3,6 +3,7 @@ scoreboard objectives add mmt_global dummy {"text":"EXTRA LIFE","color":"yellow"
 scoreboard objectives add mmt_const dummy
 scoreboard objectives add mmt_slots dummy
 scoreboard objectives add mmt_player dummy
+scoreboard objectives add mmt_last_amt dummy
 
 
 # 16 Personal Team Scoreboards
@@ -41,6 +42,7 @@ scoreboard objectives add mmt_goal_mode trigger
 scoreboard objectives add mmt_leave trigger
 scoreboard objectives add mmt_solo trigger
 scoreboard objectives add mmt_elhc trigger
+scoreboard objectives add mmt_dono_undo trigger
 
 # ------------ 16 COLORED TEAMS ------------
 team add mmt_p1 "EL Aqua"
