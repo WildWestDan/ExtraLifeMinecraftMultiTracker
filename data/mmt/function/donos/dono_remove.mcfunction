@@ -33,4 +33,11 @@ execute if entity @s[tag=mmt_active] run function mmt:donos/sub_personal_cents w
 execute if entity @s[tag=mmt_active] run function mmt:donos/update_personal_display
 function mmt:donos/update_group_display
 
+scoreboard players operation #undo_amt mmt_const = @s mmt_dono_remove
+function mmt:donos/format_amt
+execute unless score #is_undo mmt_const matches 1 run function mmt:donos/remove_msg with storage mmt:temp undo
+
+scoreboard players set @s mmt_last_amt 0
+scoreboard players operation @s mmt_last_amt -= @s mmt_dono_remove
+
 scoreboard players reset @s mmt_dono_remove
