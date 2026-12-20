@@ -145,7 +145,8 @@ It sorta feels like this should have been first, right? But we got here in the e
     -  This will add that amount to your total as well as the group total, if active.
   - Push the Subtract Amount if you made an error and you are correcting it. It should not let you go negative.
     - This will not send out an alert to the whole server, so no one will know you can't do math.
-![The Donations Menu with it's two number fields and Add and Subtract buttons.](https://github.com/user-attachments/assets/c54e1a6a-eab1-45df-90b2-ca51b9991f8a)
+  - There is also an "Undo Last" button in the donations menu as well as in the chat message whenever you add or subtract a donation. Just in case! *You can only undo once.*
+![The Donations Menu with it's two number fields and Add and Subtract buttons.](https://github.com/user-attachments/assets/d67b3e90-5e9c-4121-87c7-873b99373a9d)
 
 ### Switching Displays
 
