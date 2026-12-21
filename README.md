@@ -1,8 +1,8 @@
 ![An in-game screenshot of a donation alert with fundraising totals, goals, and milestones on the right side of the screen.](https://github.com/user-attachments/assets/12e3b876-06e7-4b2e-8b57-42edbbb3f7dd)
 
-# Extra Life Minecraft Multiplayer Tracker
+# Minecraft Charity Tracker
 
-A Java Minecraft datapack (26.x/1.21.11+) designed to get your Extra Life campaign total and milestones into your Minecraft worlds scoreboard system for up to 16 simultaneous fundraisers! There are no OP permissions required after setup, works automatically in group or solo mode and handles dollars and cents. The only command you need is `trigger MCT` and everything else is easily done through a series of on-screen menu dialogs.
+A Java Minecraft datapack (26.x/1.21.11+) designed to let you manually add your fundraising campaign total and milestones into your Minecraft worlds scoreboard system for up to 16 simultaneous fundraisers! There are no OP permissions required after setup, works automatically in group or solo mode and handles dollars and cents. The only command you need is `trigger MCT` and everything else is easily done through a series of on-screen menu dialogs.
 
 ## Features
 * **Group Display:** a server-wide Group Display that calculates all individual totals into a server-wide total. You can also create server-wide milestones for fun challenges or events when the group total grows!
@@ -43,7 +43,7 @@ A Java Minecraft datapack (26.x/1.21.11+) designed to get your Extra Life campai
 Installed separately.
 #### [Pause Button Add-On](https://modrinth.com/datapack/mmt_pauseaddon)
 - Adds a pause button to the Minecraft Main (Pause) Menu to open this datapack's menus easier.
-![Minecraft's Game Menu with the Extra Life Minecraft Multi Tracker button added.](https://github.com/user-attachments/assets/c7225663-014e-455a-8a0d-734710ea14e9)
+![Minecraft's Game Menu with the Minecraft Charity Tracker button added.](https://github.com/user-attachments/assets/57091c36-c305-4243-99d9-42a02ce0e922)
 #### [Quick Actions Add-On](https://modrinth.com/datapack/mmt_quickaddon)
 - Let you use your quick actions button in Minecraft to open this datapack's menus easier.
 
@@ -63,9 +63,9 @@ When you first initialize the datapack, it will start a series of menu dialogs a
   - **Solo Fundraiser**
     - Are you a *solo fundraiser* on a singleplayer world, or the only one fundraising on a multiplayer server? Choose "Solo Fundraiser" and you'll be able to see your own totals and milestones etc. but no one else on the server needs to!
   - **Group Total Only**
-    - Are you a server full of Extra Lifers *all working towards one goal* but you don't care about seeing your own campaign information? Choose "Group Total Only" and there's only one global display that everyone shares.
+    - Are you a server full of fundraisers *all working towards one goal* but you don't care about seeing your own campaign information? Choose "Group Total Only" and there's only one global display that everyone shares.
   - **Group & Individual Displays**
-    - Are you a server full of Extra Lifers and you have a group goal but *ALSO* want to have your own campaign information right in front of you? Choose "Group & Individual Displays" to be able to switch back and forth between looking at your own campaign information, the group information, or nothing at all. All without affecting what the other fundraisers are showing!
+    - Are you a server full of fundraisers and you have a group goal but *ALSO* want to have your own campaign information right in front of you? Choose "Group & Individual Displays" to be able to switch back and forth between looking at your own campaign information, the group information, or nothing at all. All without affecting what the other fundraisers are showing!
 ![Initial setup menu with three buttons to let players choose what mode they want to use the datapack in](https://github.com/user-attachments/assets/61ae9c1f-9005-45b0-845d-a82359bf0c8e)
 
 ## User Guide
