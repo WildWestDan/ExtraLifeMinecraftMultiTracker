@@ -2,7 +2,7 @@ execute unless items entity @s weapon.mainhand minecraft:writable_book run tellr
 execute unless items entity @s weapon.mainhand minecraft:writable_book run return 0
 
 scoreboard players set #group_locked mmt_const 1
-scoreboard players set #is_group_mode mmt_const 1
+function mmt:boards/sync_solo_mode
 scoreboard players display name .Header mmt_global {"text":"GROUP MILESTONES","color":"gold"}
 
 data remove storage mmt:temp book
