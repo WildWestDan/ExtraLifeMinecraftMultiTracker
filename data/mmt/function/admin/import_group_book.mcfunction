@@ -18,8 +18,8 @@ function mmt:books/split_newline
 
 data modify storage mmt:global data.campaign_goal set from storage mmt:temp split.line1
 data modify storage mmt:global data.stretch_goal set from storage mmt:temp split.line2
-execute if data storage mmt:temp split{line1:""} run data modify storage mmt:global data.stretch_goal set value "Not Set"
-execute if data storage mmt:temp split{line1:" "} run data modify storage mmt:global data.stretch_goal set value "Not Set"
+execute if data storage mmt:temp split{line1:""} run data modify storage mmt:global data.campaign_goal set value "Not Set"
+execute if data storage mmt:temp split{line1:" "} run data modify storage mmt:global data.campaign_goal set value "Not Set"
 execute if data storage mmt:temp split{line2:""} run data modify storage mmt:global data.stretch_goal set value "Not Set"
 execute if data storage mmt:temp split{line2:" "} run data modify storage mmt:global data.stretch_goal set value "Not Set"
 
