@@ -1,0 +1,1 @@
+$data modify storage mct:temp split.ch set string storage mct:temp split.raw $(start) $(end)

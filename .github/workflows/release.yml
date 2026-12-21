@@ -27,14 +27,14 @@ jobs:
         env:
           VER: ${{ steps.version.outputs.ver }}
         run: |
-          jq --arg desc "Dan's Extra Life Minecraft Multi Tracker - v${VER}" \
+          jq --arg desc "Dan's Minecraft Charity Tracker - v${VER}" \
             '.pack.description = $desc' pack.mcmeta > pack.mcmeta.tmp \
             && mv pack.mcmeta.tmp pack.mcmeta
 
       - name: Package main datapack zip
         run: |
           mkdir -p dist
-          zip -r "dist/ELMMT-${{ steps.version.outputs.ver }}.zip" \
+          zip -r "dist/MCT-${{ steps.version.outputs.ver }}.zip" \
             pack.mcmeta \
             pack.png \
             data/ \
@@ -65,7 +65,7 @@ jobs:
             26.3
             26.4
             26.4.1
-          files: dist/ELMMT-${{ steps.version.outputs.ver }}.zip
+          files: dist/MCT-${{ steps.version.outputs.ver }}.zip
 
   sync-readme:
     runs-on: ubuntu-latest
@@ -82,5 +82,5 @@ jobs:
             "https://api.modrinth.com/v2/project/$PROJECT_ID" \
             -H "Authorization: $MODRINTH_TOKEN" \
             -H "Content-Type: application/json" \
-            -H "User-Agent: Monkey-Mines/ELMMT-ReleaseAction" \
+            -H "User-Agent: Monkey-Mines/MCT-ReleaseAction" \
             -d @-

@@ -1,2 +1,0 @@
-$execute if score #is_group_mode mmt_const matches 0 run scoreboard players display name .PersonalTotal mmt_p$(id) [{"text":"$$(dol).$(pad)$(cnt)","color":"green","bold":true},{"text":" - Current Total","color":"aqua"}]
-$execute if score #is_group_mode mmt_const matches 1 run scoreboard players display name .PersonalTotal mmt_p$(id) [{"text":"$$(dol).$(pad)$(cnt)","color":"green","bold":true},{"text":" - Personal Total","color":"aqua"}]

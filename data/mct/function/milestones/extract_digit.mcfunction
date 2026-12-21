@@ -1,0 +1,1 @@
+$data modify storage mct:temp num.ch set string storage mct:temp num.raw $(start) $(end)

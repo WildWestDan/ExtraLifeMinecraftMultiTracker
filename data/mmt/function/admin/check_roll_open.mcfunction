@@ -1,1 +1,0 @@
-$execute unless score #slot_$(id) mmt_slots matches 1 run scoreboard players set #found_open mmt_const 1

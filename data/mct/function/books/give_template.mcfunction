@@ -1,0 +1,9 @@
+# Check if player has an active slot
+execute if entity @s[tag=mct_active] store result storage mct:temp export.id int 1 run scoreboard players get @s mct_player
+execute if entity @s[tag=mct_active] run function mct:books/check_saved_book with storage mct:temp export
+execute if entity @s[tag=mct_active] if score #has_saved mct_const matches 1 run return 1
+
+# Starter Player Book (fits cleanly with no scrollbar)
+give @s minecraft:writable_book[minecraft:custom_name={"color":"aqua","text":"Personal Milestone Book","italic":false},minecraft:writable_book_content={pages:[{raw:"$250\n$500\n\n  ---- This Page ----\n\nLine 1: Campaign Goal\nLine 2: Stretch Goal\n(Optional)\n\n$ and Numbers ONLY\n\n  ---- Pages 2+ ----\nMilestones: 1 per page"},{raw:"$50\nExample Milestone\n\n --Milestone Format--\n\nLine 1: $Amount\nLine 2: Short Desc.\n\n\nTop two lines on each page need to match this format EXACTLY!"},{raw:"$150\nPie in the Face \n\n-------------------\nDO NOT SIGN THIS BOOK\n\nAnything below line 2 doesn't matter\n\nAdd as many pages as you want! To remove milestones, clear all text from those pages pages to delete them."},{raw:"$250\nShave Head\n\n-------------------\nThree Milestones will show on your Display at a time!\n\nYou read the thing about not signing the book, right? If you sign the book, you WILL have to write your milestones again!"},{raw:"$500\nCharity Tattoo\n\n-------------------\nThis is an example of a Stretch Goal Milestone."}]}] 1
+
+tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"I just gave you a Personal Milestone Book! Edit it, then hold it in your main hand, and click ","color":"white"},{"text":"[Save Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger mct_book set 2"}},{"text":" (Also available from the Personal Config menu) to set your Goals and Milestones.","color":"white"}]

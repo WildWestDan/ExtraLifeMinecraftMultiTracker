@@ -1,0 +1,1 @@
+$execute store result score #cur_p_cents mct_const run data get storage mct:players p$(id).cents

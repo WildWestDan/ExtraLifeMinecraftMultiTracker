@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Choose Wisely",
+    "color": "aqua"
+  },
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": {
+      "text": "Which Goals & Milestones would you like to set up first?"
+    }
+  },
+  "inputs": [],
+  "columns": 2,
+  "actions": [
+    {
+      "label": { "text": "My Goals & Milestones", "color": "green", "bold": true },
+      "width": 174,
+      "tooltip": [
+        {"text":"Opens the color picker so you can claim a color and set up your personal Milestone Book.","color":"white"}
+      ],
+      "action": { "type": "minecraft:run_command", "command": "trigger MCT set 2" }
+    },
+    {
+      "label": { "text": "Group Goals & Milestones", "color": "gold", "bold": true },
+      "width": 174,
+      "tooltip": [
+        {"text":"Puts the tracker into Group Mode and gives you the Group Milestone Book first.","color":"white"}
+      ],
+      "action": { "type": "minecraft:run_command", "command": "trigger mct_admin set 9" }
+    }
+  ]
+}

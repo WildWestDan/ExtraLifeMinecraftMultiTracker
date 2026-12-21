@@ -1,0 +1,1 @@
+$execute if score #slot_$(id) mct_slots matches 1 run scoreboard players add #active_count mct_const 1

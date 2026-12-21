@@ -1,0 +1,1 @@
+$execute if score #slot_$(id) mct_slots matches 1 run function mct:donos/calc_personal_display with storage mct:temp pd

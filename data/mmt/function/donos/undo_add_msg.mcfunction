@@ -1,1 +1,0 @@
-$tellraw @s [{"text":"<Extra Life MMT> ","color":"aqua"},{"text":"Your last addition was undone. ","color":"white"},{"text":"$$(dol).$(pad)$(cnt)","color":"green"},{"text":" was removed from your total.","color":"white"}]

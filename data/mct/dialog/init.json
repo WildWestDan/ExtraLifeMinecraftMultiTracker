@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Initial Setup",
+    "color": "aqua"
+  },
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": {
+      "text": "How are you planning to use the tracker?"
+    }
+  },
+  "inputs": [],
+  "actions": [
+    {
+      "label": { "text": "Solo Fundraiser", "color": "green", "bold": true },
+      "tooltip": [
+        { "text": "Best for single-player worlds or 1 fundraiser on a server.\n\n", "color": "white" },
+        { "text": "Lets you pick a color and track your own personal total and milestones.", "color": "white" }
+      ],
+      "action": { "type": "minecraft:run_command", "command": "trigger mct_admin set 12" }
+    },
+    {
+      "label": { "text": "Group Total Only", "color": "aqua", "bold": true },
+      "tooltip": [
+        { "text": "Best when the whole server shares one combined fundraiser.\n\n", "color": "white" },
+        { "text": "Puts the tracker to Group Mode with no individual colors or Personal Milestone Displays.", "color": "white" }
+      ],
+      "action": { "type": "minecraft:run_command", "command": "trigger mct_admin set 14" }
+    },
+    {
+      "label": { "text": "Group & Individual Displays", "color": "gold", "bold": true },
+      "width": 174,
+      "tooltip": [
+        { "text": "Best for multiple fundraisers on one server.\n\n", "color": "white" },
+        { "text": "Each fundraiser is assigned a unique "},{"color":"light_purple","text":"c"},{"color":"green","text":"o"},{"color":"red","text":"l"},{"color":"yellow","text":"o"},{"color":"blue","text":"r"},{"text":" (up to 16) to see both the Group Total/Milestones Display and their own Personal Total/Milestones Display.\n", "color": "white" },
+        { "text": "\nThis will change each players in-game name color above their heads, in the tab menu, and in chat.", "color": "red" }
+      ],
+      "action": { "type": "minecraft:run_command", "command": "trigger mct_admin set 13" }
+    }
+  ]
+}

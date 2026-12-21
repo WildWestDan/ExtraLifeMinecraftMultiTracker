@@ -1,0 +1,1 @@
+$tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"You subtracted ","color":"white"},{"text":"$$(dol).$(pad)$(cnt)","color":"green"},{"text":" from your total. ","color":"white"},{"text":"[Undo]","color":"yellow","click_event":{"action":"run_command","command":"trigger mct_dono_undo"}}]
