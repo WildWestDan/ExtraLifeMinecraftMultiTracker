@@ -1,1 +1,0 @@
-$give @s minecraft:writable_book[minecraft:custom_name={"text":"Extra Life Group Book","color":"gold","italic":false},minecraft:writable_book_content={pages:$(pages)}] 1

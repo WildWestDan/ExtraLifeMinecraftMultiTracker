@@ -1,1 +1,0 @@
-$execute if score #slot_$(id) mmt_slots matches 1 run function mmt:donos/calc_personal_display with storage mmt:temp pd

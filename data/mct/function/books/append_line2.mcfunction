@@ -1,0 +1,1 @@
+$data modify storage mct:temp split.line2 set value "$(line2)$(rch)"

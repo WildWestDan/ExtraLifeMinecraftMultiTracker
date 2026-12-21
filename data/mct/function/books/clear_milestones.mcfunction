@@ -1,0 +1,1 @@
+$data modify storage mct:players p$(id).milestones set value []

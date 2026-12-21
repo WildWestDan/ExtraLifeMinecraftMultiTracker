@@ -1,0 +1,2 @@
+tag @s add mct_joined
+tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Welcome to the Minecraft Charity Tracker! If you're fundraising for yourself, click ","color":"white"},{"text":"[Join Tracker]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger MCT set 2"}},{"text":" to pick a color and set up your goals. Otherwise use the ","color":"white"},{"text":"[Main Menu]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger MCT set 1"}},{"text":" to see your options.","color":"white"}]

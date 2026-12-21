@@ -1,0 +1,42 @@
+# Allow if player has a color OR if Group Mode is locked and player is admin
+scoreboard players set #can_dono mct_const 0
+execute if entity @s[tag=mct_active] run scoreboard players set #can_dono mct_const 1
+execute if score #group_locked mct_const matches 1 if entity @s[tag=mct_grant_group_config] run scoreboard players set #can_dono mct_const 1
+
+execute if score #can_dono mct_const matches 0 run tellraw @s [{"text":"<MCT> ","color":"red"},{"text":"Claim a color first using ","color":"white"},{"text":"[trigger MCT]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger MCT"}},{"text":".","color":"white"}]
+execute if score #can_dono mct_const matches 0 run scoreboard players reset @s mct_dono_add
+execute if score #can_dono mct_const matches 0 run return 0
+
+# Add to Group Total
+scoreboard players operation #group_cents mct_const += @s mct_dono_add
+
+# Add to Player's Personal Total
+execute if entity @s[tag=mct_active] store result storage mct:temp dono.id int 1 run scoreboard players get @s mct_player
+execute if entity @s[tag=mct_active] store result storage mct:temp dono.amt int 1 run scoreboard players get @s mct_dono_add
+execute if entity @s[tag=mct_active] run function mct:donos/add_personal_cents with storage mct:temp dono
+
+# Format this donation for announcement
+scoreboard players operation #d_dol mct_const = @s mct_dono_add
+scoreboard players operation #d_cnt mct_const = @s mct_dono_add
+scoreboard players operation #d_dol mct_const /= #100 mct_const
+scoreboard players operation #d_cnt mct_const %= #100 mct_const
+
+execute store result storage mct:temp dono.dol int 1 run scoreboard players get #d_dol mct_const
+execute store result storage mct:temp dono.cnt int 1 run scoreboard players get #d_cnt mct_const
+data modify storage mct:temp dono.pad set value ""
+execute if score #d_cnt mct_const matches 0..9 run data modify storage mct:temp dono.pad set value "0"
+
+execute unless score #is_undo mct_const matches 1 as @s run function mct:donos/announce_dono with storage mct:temp dono
+execute unless score #is_undo mct_const matches 1 run function mct:donos/add_msg with storage mct:temp dono
+
+# Auto-switch Campaign -> Stretch if donations reached Campaign Goal
+execute if entity @s[tag=mct_active] run function mct:boards/check_personal_dono_goal with storage mct:temp dono
+function mct:admin/check_group_dono_goal
+
+# Update Personal & Group Displays
+execute if entity @s[tag=mct_active] run function mct:donos/update_personal_display
+function mct:donos/update_group_display
+
+scoreboard players operation @s mct_last_amt = @s mct_dono_add
+
+scoreboard players reset @s mct_dono_add

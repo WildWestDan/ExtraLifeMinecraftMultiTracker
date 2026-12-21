@@ -1,0 +1,2 @@
+$execute if score #is_group_mode mct_const matches 0 run scoreboard players display name .GroupTotal mct_global [{"text":"$$(dol).$(pad)$(cnt)","color":"green","bold":true},{"text":" - Current Total","color":"aqua"}]
+$execute if score #is_group_mode mct_const matches 1 run scoreboard players display name .GroupTotal mct_global [{"text":"$$(dol).$(pad)$(cnt)","color":"dark_green","bold":true},{"text":" - Group Total","color":"aqua"}]

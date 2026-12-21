@@ -1,0 +1,1 @@
+$tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Your last subtraction was undone. ","color":"white"},{"text":"$$(dol).$(pad)$(cnt)","color":"green"},{"text":" was added back to your total.","color":"white"}]

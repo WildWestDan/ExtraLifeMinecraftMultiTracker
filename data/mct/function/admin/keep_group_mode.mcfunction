@@ -1,0 +1,1 @@
+tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Staying in Group Mode.","color":"white"}]
