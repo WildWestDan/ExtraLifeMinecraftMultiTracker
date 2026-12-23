@@ -14,13 +14,11 @@ execute if entity @s[tag=mct_active] store result storage mct:temp dono.amt int 
 # Guard 1: If player has a personal total, prevent subtracting more than their personal balance
 execute if entity @s[tag=mct_active] run function mct:donos/fetch_personal_cents with storage mct:temp dono
 execute if entity @s[tag=mct_active] if score @s mct_dono_remove > #cur_p_cents mct_const run tellraw @s [{"text":"<MCT> ","color":"red"},{"text":"Cannot subtract more than your current personal total!","color":"white"}]
-execute if entity @s[tag=mct_active] if score @s mct_dono_remove > #cur_p_cents mct_const run scoreboard players reset @s mct_dono_remove
-execute if entity @s[tag=mct_active] if score @s mct_dono_remove > #cur_p_cents mct_const run return 0
+execute if entity @s[tag=mct_active] if score @s mct_dono_remove > #cur_p_cents mct_const run return run scoreboard players reset @s mct_dono_remove
 
 # Guard 2: If colorless admin in locked Group Mode, prevent subtracting more than #group_cents
 execute unless entity @s[tag=mct_active] if score @s mct_dono_remove > #group_cents mct_const run tellraw @s [{"text":"<MCT> ","color":"red"},{"text":"Cannot subtract more than the current group total!","color":"white"}]
-execute unless entity @s[tag=mct_active] if score @s mct_dono_remove > #group_cents mct_const run scoreboard players reset @s mct_dono_remove
-execute unless entity @s[tag=mct_active] if score @s mct_dono_remove > #group_cents mct_const run return 0
+execute unless entity @s[tag=mct_active] if score @s mct_dono_remove > #group_cents mct_const run return run scoreboard players reset @s mct_dono_remove
 
 # Subtract from Group Total (clamped at 0 as a safety net)
 scoreboard players operation #group_cents mct_const -= @s mct_dono_remove
