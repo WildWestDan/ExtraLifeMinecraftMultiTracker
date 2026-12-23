@@ -4,7 +4,30 @@ scoreboard objectives add mct_const dummy
 scoreboard objectives add mct_slots dummy
 scoreboard objectives add mct_player dummy
 scoreboard objectives add mct_last_amt dummy
+scoreboard objectives add mct_last_grp dummy
+scoreboard objectives add mct_server_optin dummy
+scoreboard objectives add mct_blank dummy " "
 
+# ------------ TRIGGERS ------------
+scoreboard objectives add MCT trigger
+scoreboard objectives add mct_donation trigger
+scoreboard objectives add mct_dono_add trigger
+scoreboard objectives add mct_dono_remove trigger
+scoreboard objectives add milestones trigger
+scoreboard objectives add mct_admin trigger
+scoreboard objectives add mct_claim trigger
+scoreboard objectives add mct_book trigger
+scoreboard objectives add mct_view trigger
+scoreboard objectives add mct_goal_mode trigger
+scoreboard objectives add mct_leave trigger
+scoreboard objectives add mct_solo trigger
+scoreboard objectives add mct_elhc trigger
+scoreboard objectives add mct_dono_undo trigger
+scoreboard objectives add mct_server_total trigger
+scoreboard objectives add mct_dono_add_server trigger
+scoreboard objectives add mct_dono_add_elsewhere trigger
+scoreboard objectives add mct_dono_remove_server trigger
+scoreboard objectives add mct_dono_remove_elsewhere trigger
 
 # 16 Personal Team Scoreboards
 scoreboard objectives add mct_p1 dummy {"text":"FUNDRAISING","color":"yellow","bold":true}
@@ -27,22 +50,6 @@ scoreboard objectives add mct_p16 dummy {"text":"FUNDRAISING","color":"yellow","
 # Constants
 scoreboard players set #10 mct_const 10
 scoreboard players set #100 mct_const 100
-
-# ------------ TRIGGERS ------------
-scoreboard objectives add MCT trigger
-scoreboard objectives add mct_donation trigger
-scoreboard objectives add mct_dono_add trigger
-scoreboard objectives add mct_dono_remove trigger
-scoreboard objectives add milestones trigger
-scoreboard objectives add mct_admin trigger
-scoreboard objectives add mct_claim trigger
-scoreboard objectives add mct_book trigger
-scoreboard objectives add mct_view trigger
-scoreboard objectives add mct_goal_mode trigger
-scoreboard objectives add mct_leave trigger
-scoreboard objectives add mct_solo trigger
-scoreboard objectives add mct_elhc trigger
-scoreboard objectives add mct_dono_undo trigger
 
 # ------------ 16 COLORED TEAMS ------------
 team add mct_p1 "Aqua"
@@ -96,7 +103,6 @@ scoreboard objectives setdisplay sidebar.team.white mct_p13
 scoreboard objectives setdisplay sidebar.team.gray mct_p14
 scoreboard objectives setdisplay sidebar.team.dark_gray mct_p15
 scoreboard objectives setdisplay sidebar.team.black mct_p16
-scoreboard objectives add mct_blank dummy " "
 
 # Storage Registry for Looping All 16 Boards
 data modify storage mct:boards all set value [ \

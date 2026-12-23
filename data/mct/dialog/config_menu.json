@@ -36,6 +36,22 @@
       "action": { "type": "show_dialog", "dialog": "mct:leave_confirm" }
     },
     {
+      "label": { "text": "Sync Totals", "color": "yellow" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Count normal additions and subtractions to your total as group additions and subtractions as well. (Default)", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mct_server_total set 2" }
+    },    
+    {
+      "label": { "text": "Split Totals", "color": "yellow" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Track campaign donations and on-server donations separately.\n\nUse this if you only want to count the money you raised while playing on this server towards the server group total.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mct_server_total set 1" }
+    },
+    {
       "label": { "text": "Show Global Display (Solo)", "color": "light_purple" },
       "width": 165,
       "tooltip": [

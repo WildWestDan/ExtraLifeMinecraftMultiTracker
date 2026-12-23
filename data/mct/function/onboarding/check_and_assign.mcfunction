@@ -8,10 +8,13 @@ $scoreboard players set @s mct_player $(id)
 tag @s add mct_active
 tag @s remove mct_global_view
 
+# Set default on-server vs offline sync functionaity (off/opt-out)
+execute unless score @s mct_server_optin matches 0..1 run scoreboard players set @s mct_server_optin 0
+
 # Join team and initialize personal storage entry
 $team join mct_p$(id) @s
 $scoreboard objectives setdisplay sidebar.team.$(color) mct_p$(id)
-$data modify storage mct:players p$(id) set value {cents: 0, goal_mode: "campaign", campaign_goal: "Not Set", stretch_goal: "Not Set", milestones: []}
+$data modify storage mct:players p$(id) set value {cents: 0, server_cents: 0, goal_mode: "campaign", campaign_goal: "Not Set", stretch_goal: "Not Set", milestones: []}
 
 # Check for Solo Player before display update
 function mct:boards/sync_solo_mode

@@ -21,6 +21,10 @@ scoreboard objectives remove mct_global
 scoreboard objectives remove mct_const
 scoreboard objectives remove mct_slots
 scoreboard objectives remove mct_player
+scoreboard objectives remove mct_last_amt
+scoreboard objectives remove mct_last_grp
+
+# Remove all player objectives
 scoreboard objectives remove mct_p1
 scoreboard objectives remove mct_p2
 scoreboard objectives remove mct_p3
@@ -54,7 +58,12 @@ scoreboard objectives remove mct_leave
 scoreboard objectives remove mct_solo
 scoreboard objectives remove mct_elhc
 scoreboard objectives remove mct_dono_undo
-scoreboard objectives remove mct_last_amt
+scoreboard objectives remove mct_server_total
+scoreboard objectives remove mct_server_optin
+scoreboard objectives remove mct_dono_add_server
+scoreboard objectives remove mct_dono_add_elsewhere
+scoreboard objectives remove mct_dono_remove_server
+scoreboard objectives remove mct_dono_remove_elsewhere
 
 # Remove tags & storage
 tag @a remove mct_active

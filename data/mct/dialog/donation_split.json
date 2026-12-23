@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Split Donations", "color": "aqua" },
+  "columns": 2,
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "key": "dollars",
+      "label": { "text": "Dollars (Whole Number)", "color": "aqua" },
+      "initial": "0",
+      "max_length": 6
+    },
+    {
+      "type": "minecraft:text",
+      "key": "cents",
+      "label": { "text": "Cents (MUST be 2 Digits: 00-99)", "color": "aqua" },
+      "initial": "00",
+      "max_length": 2
+    }
+  ],
+  "actions": [
+    {
+      "label": { "text": "Add: Include Group", "color": "green" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mct_dono_add_server set $(dollars)$(cents)"
+      }
+    },
+    {
+      "label": { "text": "Subtract: Include Group", "color": "red" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mct_dono_remove_server set $(dollars)$(cents)"
+      }
+    },
+    {
+      "label": { "text": "Add: Just My Total", "color": "green" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mct_dono_add_elsewhere set $(dollars)$(cents)"
+      }
+    },
+    {
+      "label": { "text": "Subtract: Just My Total", "color": "red" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mct_dono_remove_elsewhere set $(dollars)$(cents)"
+      }
+    },
+    {
+      "label": { "text": "Undo Last", "color": "yellow" },
+      "tooltip": { "text": "Reverses your last Add or Subtract (once).", "color": "white" },
+      "action": { "type": "run_command", "command": "trigger mct_dono_undo" }
+    }
+  ],
+  "exit_action": {
+    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "action": { "type": "show_dialog", "dialog": "mct:main_menu" }
+  }
+}

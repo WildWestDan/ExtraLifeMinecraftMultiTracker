@@ -9,17 +9,35 @@ execute as @a[scores={MCT=2..}] run dialog show @s mct:onboarding
 scoreboard players reset @a MCT
 scoreboard players enable @a MCT
 
+# Make sure every player has a valid server opt-in (default 0 = sync)
+execute as @a unless score @s mct_server_optin matches 0..1 run scoreboard players set @s mct_server_optin 0
+
 # Quick Donation Trigger (trigger donation)
-execute as @a[scores={mct_donation=1..}] run dialog show @s mct:donation
+execute as @a[scores={mct_donation=1..,mct_server_optin=0}] run dialog show @s mct:donation
+execute as @a[scores={mct_donation=1..,mct_server_optin=1}] run dialog show @s mct:donation_split
 scoreboard players reset @a mct_donation
 scoreboard players enable @a mct_donation
 
 # Donation Math Triggers
+execute as @a[scores={mct_dono_add=1..}] run scoreboard players set #dono_location mct_const 0
 execute as @a[scores={mct_dono_add=1..}] run function mct:donos/dono_add
 scoreboard players enable @a mct_dono_add
+execute as @a[scores={mct_dono_add_server=1..}] run function mct:donos/set_add_on_server
+execute as @a[scores={mct_dono_add_elsewhere=1..}] run function mct:donos/set_add_elsewhere
+scoreboard players reset @a mct_dono_add_server
+scoreboard players reset @a mct_dono_add_elsewhere
+scoreboard players enable @a mct_dono_add_server
+scoreboard players enable @a mct_dono_add_elsewhere
 
+execute as @a[scores={mct_dono_remove=1..}] run scoreboard players set #dono_location mct_const 0
 execute as @a[scores={mct_dono_remove=1..}] run function mct:donos/dono_remove
 scoreboard players enable @a mct_dono_remove
+execute as @a[scores={mct_dono_remove_server=1..}] run function mct:donos/set_remove_on_server
+execute as @a[scores={mct_dono_remove_elsewhere=1..}] run function mct:donos/set_remove_elsewhere
+scoreboard players reset @a mct_dono_remove_server
+scoreboard players reset @a mct_dono_remove_elsewhere
+scoreboard players enable @a mct_dono_remove_server
+scoreboard players enable @a mct_dono_remove_elsewhere
 
 execute as @a[scores={mct_dono_undo=1..}] run function mct:donos/dono_undo
 scoreboard players reset @a mct_dono_undo
@@ -46,6 +64,13 @@ scoreboard players enable @a milestones
 execute as @a[scores={mct_goal_mode=1..}] run function mct:milestones/toggle_goal_mode
 scoreboard players reset @a mct_goal_mode
 scoreboard players enable @a mct_goal_mode
+
+# Server Total vs Personal Total Triggers
+execute as @a[scores={mct_server_total=1}] run scoreboard players set @s mct_server_optin 1
+execute as @a[scores={mct_server_total=2}] run scoreboard players set @s mct_server_optin 0
+execute as @a[scores={mct_server_total=1..}] run tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Server total setting updated.","color":"white"}]
+scoreboard players reset @a mct_server_total
+scoreboard players enable @a mct_server_total
 
 # Display View Triggers (1 = Personal Display, 2 = Global Display, 3 = Hide Your Display)
 execute as @a[scores={mct_view=1}] run function mct:boards/view_personal

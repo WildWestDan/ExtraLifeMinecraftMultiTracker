@@ -7,6 +7,18 @@ execute if score #can_dono mct_const matches 0 run tellraw @s [{"text":"<MCT> ",
 execute if score #can_dono mct_const matches 0 run scoreboard players reset @s mct_dono_remove
 execute if score #can_dono mct_const matches 0 run return 0
 
+# Decide whether this donation touches the group and server totals
+scoreboard players set #affect_group mct_const 0
+execute if score @s mct_server_optin matches 0 run scoreboard players set #affect_group mct_const 1
+execute if score @s mct_server_optin matches 1 if score #dono_location mct_const matches 1 run scoreboard players set #affect_group mct_const 1
+# Undo: reuse what the original donation did, not the current mode or location
+execute if score #is_undo mct_const matches 1 run scoreboard players operation #affect_group mct_const = @s mct_last_grp
+
+# A colorless admin has no personal total, so a "Just My Total" change would do nothing
+execute unless entity @s[tag=mct_active] if score #affect_group mct_const matches 0 run tellraw @s [{"text":"<MCT> ","color":"red"},{"text":"You don't have a personal total. Use Include Group to change the group total.","color":"white"}]
+execute unless entity @s[tag=mct_active] if score #affect_group mct_const matches 0 run scoreboard players reset @s mct_dono_remove
+execute unless entity @s[tag=mct_active] if score #affect_group mct_const matches 0 run return 0
+
 # Prepare temp storage for personal check
 execute if entity @s[tag=mct_active] store result storage mct:temp dono.id int 1 run scoreboard players get @s mct_player
 execute if entity @s[tag=mct_active] store result storage mct:temp dono.amt int 1 run scoreboard players get @s mct_dono_remove
@@ -23,11 +35,14 @@ execute unless entity @s[tag=mct_active] if score @s mct_dono_remove > #group_ce
 execute unless entity @s[tag=mct_active] if score @s mct_dono_remove > #group_cents mct_const run return 0
 
 # Subtract from Group Total (clamped at 0 as a safety net)
-scoreboard players operation #group_cents mct_const -= @s mct_dono_remove
+execute if score #affect_group mct_const matches 1 run scoreboard players operation #group_cents mct_const -= @s mct_dono_remove
 execute if score #group_cents mct_const matches ..-1 run scoreboard players set #group_cents mct_const 0
 
-# Subtract from Personal Total (only if player has a color)
+# Subtract from Personal Total
 execute if entity @s[tag=mct_active] run function mct:donos/sub_personal_cents with storage mct:temp dono
+
+# Subtract from Server total when this removal counts toward the group
+execute if entity @s[tag=mct_active] if score #affect_group mct_const matches 1 run function mct:donos/sub_server_cents with storage mct:temp dono
 
 # Update Personal & Group Displays
 execute if entity @s[tag=mct_active] run function mct:donos/update_personal_display
@@ -39,5 +54,6 @@ execute unless score #is_undo mct_const matches 1 run function mct:donos/remove_
 
 scoreboard players set @s mct_last_amt 0
 scoreboard players operation @s mct_last_amt -= @s mct_dono_remove
+scoreboard players operation @s mct_last_grp = #affect_group mct_const
 
 scoreboard players reset @s mct_dono_remove

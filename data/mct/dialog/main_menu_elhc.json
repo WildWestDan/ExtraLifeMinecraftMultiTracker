@@ -1,12 +1,12 @@
 {
   "type": "minecraft:multi_action",
-  "title": [{ "text": "Charity", "color": "aqua", "bold": true },{ "text": " Hardcore Control", "color": "yellow" }],
+  "title": [{ "text": "Extra Life Hardcore Controls", "color": "aqua", "bold": true },{ "text": "Extra Life Hardcore Control", "color": "yellow" }],
   "columns": 2,
   "actions": [
     {
       "label": { "text": "Add / Remove Donation", "color": "green", "bold": true },
       "width": 180,
-      "action": { "type": "show_dialog", "dialog": "mct:donation" }
+      "action": { "type": "run_command", "command": "trigger mct_donation set 1" }
     },
     {
       "label": { "text": "Select Visible Milestones", "color": "gold", "bold": true },

@@ -6,7 +6,7 @@
     {
       "label": { "text": "Add / Remove Donation", "color": "green", "bold": true },
       "width": 180,
-      "action": { "type": "show_dialog", "dialog": "mct:donation" }
+      "action": { "type": "run_command", "command": "trigger mct_donation set 1" }
     },
     {
       "label": { "text": "Select Visible Milestones", "color": "gold", "bold": true },
