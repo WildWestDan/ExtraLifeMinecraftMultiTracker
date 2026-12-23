@@ -1,0 +1,1 @@
+$execute store result storage mct:players p$(id).split int 1 run scoreboard players get @s mct_server_optin

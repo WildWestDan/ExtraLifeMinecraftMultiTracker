@@ -21,6 +21,8 @@
   "actions": [
     {
       "label": { "text": "Add: Include Group", "color": "green" },
+      "tooltip":
+        { "text": "Counts toward your total, your on-server total and the group total.", "color": "white" },
       "action": {
         "type": "dynamic/run_command",
         "template": "trigger mct_dono_add_server set $(dollars)$(cents)"
@@ -28,6 +30,8 @@
     },
     {
       "label": { "text": "Subtract: Include Group", "color": "red" },
+      "tooltip":
+        { "text": "Removes from your total, your on-server total and the group total.", "color": "white" },      
       "action": {
         "type": "dynamic/run_command",
         "template": "trigger mct_dono_remove_server set $(dollars)$(cents)"
@@ -35,13 +39,17 @@
     },
     {
       "label": { "text": "Add: Just My Total", "color": "green" },
-      "action": {
+      
+      "tooltip":
+        { "text": "Counts toward your total only (e.g. donations raised off this server).", "color": "white" },      "action": {
         "type": "dynamic/run_command",
         "template": "trigger mct_dono_add_elsewhere set $(dollars)$(cents)"
       }
     },
     {
       "label": { "text": "Subtract: Just My Total", "color": "red" },
+      "tooltip":
+        { "text": "Removes from your total only. The group total is not changed.", "color": "white" },      
       "action": {
         "type": "dynamic/run_command",
         "template": "trigger mct_dono_remove_elsewhere set $(dollars)$(cents)"

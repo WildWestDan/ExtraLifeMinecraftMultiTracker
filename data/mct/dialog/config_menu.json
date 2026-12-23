@@ -39,10 +39,10 @@
       "label": { "text": "Sync Totals", "color": "yellow" },
       "width": 165,
       "tooltip": [
-        { "text": "Count normal additions and subtractions to your total as group additions and subtractions as well. (Default)", "color": "white" }
+        { "text": "Every addition and subtraction to your total also updates the group total. (Default)", "color": "white" }
       ],
       "action": { "type": "run_command", "command": "trigger mct_server_total set 2" }
-    },    
+    },
     {
       "label": { "text": "Split Totals", "color": "yellow" },
       "width": 165,

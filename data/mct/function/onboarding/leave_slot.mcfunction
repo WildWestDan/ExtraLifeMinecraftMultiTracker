@@ -11,5 +11,6 @@ tag @s remove mct_active
 tag @s remove mct_global_view
 scoreboard players reset @s mct_player
 scoreboard players reset @s mct_last_amt
+scoreboard players reset @s mct_last_grp
 
 tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"You left your fundraiser color. That color is now open for others.","color":"white"}]

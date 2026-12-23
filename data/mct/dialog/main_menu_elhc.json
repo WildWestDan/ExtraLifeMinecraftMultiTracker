@@ -1,6 +1,6 @@
 {
   "type": "minecraft:multi_action",
-  "title": [{ "text": "Extra Life Hardcore Controls", "color": "aqua", "bold": true },{ "text": "Extra Life Hardcore Control", "color": "yellow" }],
+  "title": [{ "text": "Extra Life", "color": "aqua", "bold": true },{ "text": " Hardcore Control", "color": "yellow" }],
   "columns": 2,
   "actions": [
     {

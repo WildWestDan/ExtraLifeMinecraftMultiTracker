@@ -1,3 +1,5 @@
+scoreboard players set #dono_ok mct_const 0
+
 # Allow if player has a color OR if Group Mode is locked and player is admin
 scoreboard players set #can_dono mct_const 0
 execute if entity @s[tag=mct_active] run scoreboard players set #can_dono mct_const 1
@@ -40,7 +42,7 @@ execute store result storage mct:temp dono.cnt int 1 run scoreboard players get 
 data modify storage mct:temp dono.pad set value ""
 execute if score #d_cnt mct_const matches 0..9 run data modify storage mct:temp dono.pad set value "0"
 
-execute unless score #is_undo mct_const matches 1 if score @s mct_server_optin matches 0 as @s run function mct:donos/announce_dono with storage mct:temp dono
+execute unless score #is_undo mct_const matches 1 if score #affect_group mct_const matches 1 run function mct:donos/announce_dono with storage mct:temp dono
 execute unless score #is_undo mct_const matches 1 run function mct:donos/add_msg with storage mct:temp dono
 
 # Auto-switch Campaign -> Stretch if donations reached Campaign Goal
@@ -54,4 +56,5 @@ function mct:donos/update_group_display
 scoreboard players operation @s mct_last_amt = @s mct_dono_add
 scoreboard players operation @s mct_last_grp = #affect_group mct_const
 
+scoreboard players set #dono_ok mct_const 1
 scoreboard players reset @s mct_dono_add

@@ -68,7 +68,8 @@ scoreboard players enable @a mct_goal_mode
 # Server Total vs Personal Total Triggers
 execute as @a[scores={mct_server_total=1}] run scoreboard players set @s mct_server_optin 1
 execute as @a[scores={mct_server_total=2}] run scoreboard players set @s mct_server_optin 0
-execute as @a[scores={mct_server_total=1..}] run tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Server total setting updated.","color":"white"}]
+execute as @a[scores={mct_server_total=1}] run tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Split Totals on: ","color":"yellow"},{"text":"choose Include Group or Just My Total for each donation.","color":"white"}]
+execute as @a[scores={mct_server_total=2}] run tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Sync Totals on: ","color":"yellow"},{"text":"every donation also counts toward the group total.","color":"white"}]
 scoreboard players reset @a mct_server_total
 scoreboard players enable @a mct_server_total
 
